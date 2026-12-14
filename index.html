@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Permanent Summer | Holiday rentals, hospitality software, travel &amp; outdoor spaces</title>
-<meta name="description" content="Permanent Summer Lda: holiday rentals in Altura (Algarve), SummerFlow hospitality software, Permanent Summer Voyages travel design and company retreats, and outdoor spaces supply. From Portugal to the Indian Ocean.">
+<meta name="description" content="Permanent Summer Lda: holiday rentals in Altura (Algarve), SummerFlow hospitality software, Permanent Summer Voyages company retreats, and outdoor spaces supply.">
 <link rel="canonical" href="https://permanentsummer.co/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Permanent Summer — One company. Four ways to live the summer.">
@@ -26,16 +26,31 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Permanent Summer Lda",
-  "url": "https://permanentsummer.co/",
-  "email": "info@permanentsummer.co",
-  "telephone": "+351924477353",
-  "taxID": "516416804",
-  "address": { "@type": "PostalAddress", "addressLocality": "Altura", "addressRegion": "Algarve", "addressCountry": "PT" },
-  "sameAs": [
-    "https://summerflow.permanentsummer.co/",
-    "https://permanentsummervoyages.com/"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://permanentsummer.co/#organization",
+      "name": "Permanent Summer Lda",
+      "alternateName": "Permanent Summer",
+      "url": "https://permanentsummer.co/",
+      "email": "info@permanentsummer.co",
+      "telephone": "+351924477353",
+      "taxID": "516416804",
+      "address": { "@type": "PostalAddress", "addressLocality": "Altura", "addressRegion": "Algarve", "addressCountry": "PT" },
+      "subOrganization": [
+        { "@type": "LodgingBusiness", "name": "Permanent Summer Stay", "url": "https://permanentsummer.co/stay/" },
+        { "@type": "Organization", "name": "SummerFlow", "url": "https://permanentsummer.co/summerflow/" },
+        { "@type": "TravelAgency", "name": "Permanent Summer Voyages", "url": "https://permanentsummervoyages.com/" },
+        { "@type": "Organization", "name": "Permanent Summer Spaces", "url": "https://permanentsummer.co/spaces/" }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://permanentsummer.co/#website",
+      "name": "Permanent Summer",
+      "url": "https://permanentsummer.co/",
+      "publisher": { "@id": "https://permanentsummer.co/#organization" }
+    }
   ]
 }
 </script>
@@ -218,8 +233,8 @@
       <div class="q">What brings <br>you here?</div>
       <a class="hot" href="/stay/"><span class="k">I WANT</span><span class="v">A holiday in the Algarve →</span></a>
       <a href="#summerflow"><span class="k">I HOST</span><span class="v">Short-term rentals →</span></a>
-      <a href="#voyages"><span class="k">I'M PLANNING</span><span class="v">A trip or a holiday →</span></a>
-      <a href="#voyages"><span class="k">WE'RE ORGANISING</span><span class="v">A company retreat →</span></a>
+      <a href="https://permanentsummervoyages.com/"><span class="k">I'M PLANNING</span><span class="v">A trip or a holiday →</span></a>
+      <a href="https://permanentsummervoyages.com/events/"><span class="k">WE'RE ORGANISING</span><span class="v">A company retreat →</span></a>
       <a href="/spaces/"><span class="k">I NEED</span><span class="v">Equipment for a project →</span></a>
     </div>
   </section>
@@ -271,11 +286,9 @@
         <span class="num">03</span>
         <h3>Permanent Summer Voyages</h3>
         <p class="tagline">Travel, with someone who picks up.</p>
-        <p class="desc">Company retreats for teams in the Algarve and Mauritius, plus business and leisure travel, designed end to end. 35 years of experience and one person who follows your trip before, during and after.</p>
-        <div class="chips"><span>Company retreats</span><span>Business travel</span><span>Tailor-made trips</span><span>Indian Ocean</span></div>
+        <p class="desc">Company retreats and tailor-made trips in the Algarve and Mauritius. Everything is planned on <a href="https://permanentsummervoyages.com/">Permanent Summer Voyages</a>.</p>
         <div class="actions">
-          <a class="btn" href="https://permanentsummervoyages.com/">Plan a trip</a>
-          <a class="link" href="https://permanentsummervoyages.com/">Visit Voyages</a>
+          <a class="btn" href="https://permanentsummervoyages.com/">Visit Voyages</a>
         </div>
       </div>
       <div class="media">
