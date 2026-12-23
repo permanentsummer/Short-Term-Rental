@@ -13,15 +13,16 @@ function money(v){v=Math.round(v/100)*100;return '€'+v.toString().replace(/\B(
 var est=$('#est');
 if(est){
  // public selling prices, EUR excl. VAT, ex-works. Range shown = price to price + 5%
- var P={court:{olimpia:21040,panoramix:23570,brutux:26820},install:2875,cover:{pro:59800,xl:64690},assembly:5750,flap:6900};
+ var P={court:{classic:21040,panoramic:23570,reinforced:26820},install:2875,cover:{pro:59800,xl:64690},assembly:5750,flap:6900};
  var qty=1,out=$('#qty');
+ function lab(nm){var i=$('input[name='+nm+']:checked',est);return i?i.nextElementSibling.textContent:''}
  function val(nm){var i=$('input[name='+nm+']:checked',est);return i?i.value:null}
  function calc(){
   var m=val('model'),c=val('cover'),inst=val('inst')==='yes',fl=$('#flap'),lines=[];
   fl.disabled=(c==='none'); if(c==='none')fl.checked=false;
-  var t=P.court[m]*qty; lines.push(qty+' × '+m.charAt(0).toUpperCase()+m.slice(1)+' — '+T.l_court);
+  var t=P.court[m]*qty; lines.push(qty+' × '+lab('model')+' — '+T.l_court);
   if(inst){t+=P.install*qty;lines.push(T.l_inst)}
-  if(c!=='none'){t+=(P.cover[c]+P.assembly)*qty;lines.push(qty+' × '+(c==='pro'?'One-Pro':'One-Pro XL')+' — '+T.l_cover);
+  if(c!=='none'){t+=(P.cover[c]+P.assembly)*qty;lines.push(qty+' × '+lab('cover')+' — '+T.l_cover);
    if(fl.checked){t+=P.flap*qty;lines.push(T.l_flap)}}
   $('#price').innerHTML='<span>'+money(t)+'</span> – <span>'+money(t*1.05)+'</span>';
   $('#incl').innerHTML=lines.map(function(l){return '<li>'+l+'</li>'}).join('');
