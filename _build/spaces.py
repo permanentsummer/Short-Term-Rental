@@ -230,8 +230,8 @@ def img(k, alt, cls='', lazy=True, w=1600, h=1200):
 # ------------------------------------------------------------------ pages
 def page_home():
     s = header('', over=True)
-    slides = [('urb-1', X('Sun loungers on a seaside promenade','Transats sur une promenade en bord de mer','Espreguiçadeiras num passeio à beira-mar'), X('Urban furniture · seaside promenade','Mobilier urbain · promenade en bord de mer','Mobiliário urbano · passeio marítimo')),
-              ('proj/cascavelle-1', X('Playground at Cascavelle, Mauritius','Aire de jeux à Cascavelle, Maurice','Parque infantil em Cascavelle, Maurícia'), X('Playground · Cascavelle, Mauritius','Aire de jeux · Cascavelle, Maurice','Parque infantil · Cascavelle, Maurícia')),
+    slides = [('proj/cascavelle-1', X('Playground at Cascavelle, Mauritius','Aire de jeux à Cascavelle, Maurice','Parque infantil em Cascavelle, Maurícia'), X('Playground · Cascavelle, Mauritius','Aire de jeux · Cascavelle, Maurice','Parque infantil · Cascavelle, Maurícia')),
+              ('urb-1', X('Sun loungers on a seaside promenade','Transats sur une promenade en bord de mer','Espreguiçadeiras num passeio à beira-mar'), X('Urban furniture · seaside promenade','Mobilier urbain · promenade en bord de mer','Mobiliário urbano · passeio marítimo')),
               ('fit-4', X('Outdoor fitness park by the sea','Parc de fitness en bord de mer','Parque de fitness junto ao mar'), X('Outdoor fitness · senior park','Fitness extérieur · parc seniors','Fitness exterior · parque sénior')),
               ('proj/metro-1', X('Landscaped play area under a viaduct in Mauritius','Aire de jeux paysagée sous un viaduc à Maurice','Área de jogo paisagística sob um viaduto na Maurícia'), X('Public space · Metro Express, Mauritius','Espace public · Metro Express, Maurice','Espaço público · Metro Express, Maurícia'))]
     imgs = ''.join(f'<img src="{IMG}{k}.jpg" alt="{esc(L(al))}" data-cap="{esc(L(cp))}"{" class=on" if i == 0 else " loading=lazy"} width="1600" height="1000">' for i, (k, al, cp) in enumerate(slides))

@@ -258,6 +258,7 @@ section[id]{scroll-margin-top:90px}
 /* header over the hero (home) */
 .top.over{position:fixed;left:0;right:0;background:transparent;backdrop-filter:none;transition:background .3s ease,box-shadow .3s ease}
 .top.over:not(.solid) .logo,.top.over:not(.solid) .lang a{color:#fff}
+.top.over:not(.solid) .lang a.on{background:rgba(255,255,255,.22);color:#fff}
 .top.over:not(.solid) .logo small{color:rgba(255,255,255,.8)}
 .top.over:not(.solid) .nav{background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 .top.over:not(.solid) .nav>a,.top.over:not(.solid) .nav summary{color:#fff}
@@ -270,7 +271,7 @@ section[id]{scroll-margin-top:90px}
 .hs>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1);transition:opacity 1.2s ease,transform 7s ease}
 .hs>img.on{opacity:1;transform:scale(1.06)}
 .hs:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,8,.5) 0%,rgba(20,12,8,0) 26%,rgba(20,12,8,0) 42%,rgba(20,12,8,.8) 100%)}
-.hs .in{position:relative;z-index:1;width:100%;max-width:1440px;margin:0 auto;padding:0 40px 56px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px}
+.hs .in{position:relative;z-index:1;width:100%;max-width:1312px;margin:0 auto;padding:0 32px 56px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px}
 .hs .txt{max-width:840px;display:flex;flex-direction:column;gap:22px}
 .hs .cap{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
 .hs h1{font-size:clamp(44px,6.4vw,88px);line-height:.98;letter-spacing:-.035em;color:#fff}
@@ -288,7 +289,8 @@ section[id]{scroll-margin-top:90px}
 .strip .clients{flex:1;padding:0;align-items:stretch}
 .strip .cl{justify-content:space-between}
 /* product cards */
-#products .head{align-items:flex-end;justify-content:space-between;margin-bottom:44px}
+#products .head{align-items:flex-end;justify-content:space-between;gap:24px 48px;margin-bottom:44px}
+#products .head h2{max-width:720px}
 .pcs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .pc{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:400px;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;background:#3a2a20;transition:transform .35s ease,box-shadow .35s ease}
 .pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
