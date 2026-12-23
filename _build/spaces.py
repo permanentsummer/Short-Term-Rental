@@ -7,6 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ['en', 'fr', 'pt']
 SITE = 'https://permanentsummer.co'
 IMG = '/assets/spaces/img/'
+CAL = 'https://calendly.com/permanentsummerlda/15min'
 lang = 'en'
 
 def X(en, fr, pt): return {'en': en, 'fr': fr, 'pt': pt}
@@ -43,6 +44,7 @@ C = {
             'Répondez à 4 questions rapides et recevez une première proposition sous 48 heures.',
             'Responda a 4 perguntas rápidas e receba uma primeira proposta em 48 horas.'),
  'cta_b': X('Start my project →', 'Démarrer mon projet →', 'Iniciar o meu projeto →'),
+ 'call': X('Book a 15-min call', 'Réserver un appel de 15 min', 'Marcar chamada de 15 min'),
  'faq': X('FAQ', 'FAQ', 'Perguntas frequentes'),
  'faq_t': X('Good questions', 'Bonnes questions', 'Boas perguntas'),
  'faq_p': X('Ask us anything else on WhatsApp or by email.', 'Posez-nous toute autre question sur WhatsApp ou par e-mail.', 'Pergunte-nos o que quiser por WhatsApp ou e-mail.'),
@@ -161,21 +163,21 @@ def head(title, desc, slug, extra=''):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{SITE}{url(slug)}">
 <meta property="og:image" content="{SITE}{IMG}wide.jpg">
-<meta name="theme-color" content="#B4532F">
+<meta name="theme-color" content="#FBF7F2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/assets/spaces/site.css?v={ASSET_V}">
 {extra}
 </head>
 <body>
 '''
 
-def header(slug, active=''):
+def header(slug, active='', over=False):
     dd = ''.join(f'<a href="{url(p["slug"])}">{L(p["name"])}</a>' for p in PRODUCTS)
     langs = ''.join(f'<a href="{url(slug, lg)}" hreflang="{lg}" lang="{lg}" class="{"on" if lg == lang else ""}">{lg.upper()}</a>' for lg in LANGS)
     on = lambda k: ' class="on"' if active == k else ''
-    return f'''<header class="top"><div class="wrap">
+    return f'''<header class="top{' over' if over else ''}"><div class="wrap">
 <a class="logo" href="{url('')}"><i aria-hidden="true"></i><span><b>Permanent Summer</b><small>SPACES</small></span></a>
 <nav class="nav" id="nav" aria-label="Main">
 <details><summary>{L(C['products'])} ▾</summary><div class="dd">{dd}</div></details>
@@ -215,7 +217,7 @@ def logos():
     return f'<div class="logos"><span>{L(C["partners"])}</span></div>'
 
 def cta():
-    return f'<section class="sec"><div class="wrap"><div class="cta"><div><b>{L(C["cta_t"])}</b><span class="muted">{L(C["cta_p"])}</span></div><a class="btn" href="{url("contact")}">{L(C["cta_b"])}</a></div></div></section>'
+    return f'<section class="sec"><div class="wrap"><div class="cta"><div><b>{L(C["cta_t"])}</b><span class="muted">{L(C["cta_p"])}</span></div><div class="ctas"><a class="btn" href="{url("contact")}">{L(C["cta_b"])}</a><a class="btn line" href="{CAL}" target="_blank" rel="noopener">{L(C["call"])}</a></div></div></div></section>'
 
 def faqblock(items):
     if not items: return ''
@@ -227,35 +229,47 @@ def img(k, alt, cls='', lazy=True, w=1600, h=1200):
 
 # ------------------------------------------------------------------ pages
 def page_home():
-    s = header('')
-    s += f'''<section class="hero">{img('wide', L(X('Wooden playground at an international school in Mauritius','Aire de jeux en bois dans une école internationale à Maurice','Parque infantil em madeira numa escola internacional na Maurícia')), lazy=False)}
-<div class="in"><div class="txt"><span class="cap">{L(X('PROJECT · ÉCOLE DU NORD, MAURITIUS','PROJET · ÉCOLE DU NORD, MAURICE','PROJETO · ÉCOLE DU NORD, MAURÍCIA'))}</span>
-<h1>{L(X('Outdoor spaces, made in Europe.','Des espaces extérieurs, fabriqués en Europe.','Espaços exteriores, fabricados na Europa.'))}</h1>
-<p>{L(X('Certified playgrounds, padel courts, fitness parks and urban furniture for hotels, clubs, developers and public projects.','Aires de jeux, terrains de padel, parcs de fitness et mobilier urbain certifiés pour hôtels, clubs, promoteurs et projets publics.','Parques infantis, campos de padel, parques de fitness e mobiliário urbano certificados para hotéis, clubes, promotores e projetos públicos.'))}</p></div>
-<div class="ctas"><a class="btn light" href="#products">{L(X('Explore products','Voir les produits','Ver produtos'))}</a><a class="btn" href="{url('contact')}">{L(C['start'])}</a></div></div></section>
-<div class="wrap" style="padding-top:36px">{clients()}</div>
-<section id="products" class="sec" style="padding-top:40px"><div class="wrap">
-<div class="head center" style="flex-direction:column;justify-content:center"><span class="pill">{L(X('Product lines','Gammes de produits','Linhas de produtos'))}</span><h2>{L(X('Everything for your outdoor project','Tout pour votre projet extérieur','Tudo para o seu projeto exterior'))}</h2></div>
-<div class="g4">'''
+    s = header('', over=True)
+    slides = [('proj/cascavelle-1', X('Playground at Cascavelle, Mauritius','Aire de jeux à Cascavelle, Maurice','Parque infantil em Cascavelle, Maurícia'), X('Playground · Cascavelle, Mauritius','Aire de jeux · Cascavelle, Maurice','Parque infantil · Cascavelle, Maurícia')),
+              ('urb-1', X('Sun loungers on a seaside promenade','Transats sur une promenade en bord de mer','Espreguiçadeiras num passeio à beira-mar'), X('Urban furniture · seaside promenade','Mobilier urbain · promenade en bord de mer','Mobiliário urbano · passeio marítimo')),
+              ('fit-4', X('Outdoor fitness park by the sea','Parc de fitness en bord de mer','Parque de fitness junto ao mar'), X('Outdoor fitness · senior park','Fitness extérieur · parc seniors','Fitness exterior · parque sénior')),
+              ('proj/metro-1', X('Landscaped play area under a viaduct in Mauritius','Aire de jeux paysagée sous un viaduc à Maurice','Área de jogo paisagística sob um viaduto na Maurícia'), X('Public space · Metro Express, Mauritius','Espace public · Metro Express, Maurice','Espaço público · Metro Express, Maurícia'))]
+    imgs = ''.join(f'<img src="{IMG}{k}.jpg" alt="{esc(L(al))}" data-cap="{esc(L(cp))}"{" class=on" if i == 0 else " loading=lazy"} width="1600" height="1000">' for i, (k, al, cp) in enumerate(slides))
+    bars = ''.join(f'<button type="button" aria-label="{L(X("Show photo","Voir la photo","Ver foto"))} {i+1}"{" aria-current=true" if i == 0 else ""}><span></span></button>' for i in range(len(slides)))
+    s += f'''<section class="hs" aria-roledescription="carousel" aria-label="{L(X('Project photos','Photos de projets','Fotos de projetos'))}">{imgs}
+<div class="in"><div class="txt"><span class="cap">{L(X('European-made outdoor equipment','Équipements extérieurs fabriqués en Europe','Equipamentos exteriores fabricados na Europa'))}</span>
+<h1>{L(X('Outdoor spaces people <span class="hl">come back to</span>.','Des espaces extérieurs où l’on <span class="hl">revient</span>.','Espaços exteriores onde se <span class="hl">volta sempre</span>.'))}</h1>
+<p>{L(X('Playgrounds, padel courts, outdoor fitness and urban furniture for hotels, municipalities, schools and developers.','Aires de jeux, terrains de padel, fitness extérieur et mobilier urbain pour hôtels, collectivités, écoles et promoteurs.','Parques infantis, campos de padel, fitness exterior e mobiliário urbano para hotéis, municípios, escolas e promotores.'))}</p>
+<div class="ctas"><a class="btn" href="{url('contact')}">{L(C['cta_b'])}</a><a class="btn glass" href="{CAL}" target="_blank" rel="noopener">{L(C['call'])}</a></div></div>
+<div class="ctl"><span class="hs-cap" aria-live="polite">{esc(L(slides[0][2]))}</span><div class="bars">{bars}</div></div></div></section>
+<section class="strip"><div class="wrap"><p>{L(X('Supplying projects in the Indian Ocean, Africa and Europe','Nous équipons des projets dans l’océan Indien, en Afrique et en Europe','Fornecemos projetos no Oceano Índico, em África e na Europa'))}</p>{clients(False)}</div></section>
+<section id="products" class="sec"><div class="wrap">
+<div class="head rv"><h2>{L(X('One supplier for the <span class="hl soft">whole</span> outdoor space.','Un seul fournisseur pour <span class="hl soft">tout</span> l’espace extérieur.','Um só fornecedor para <span class="hl soft">todo</span> o espaço exterior.'))}</h2>
+<p class="muted lead">{L(X('Equipment made in Europe, specified for your site and shipped to it. Supply only, or with supervised installation.','Des équipements fabriqués en Europe, adaptés à votre site et livrés jusqu’à lui. Fourniture seule ou avec installation supervisée.','Equipamentos fabricados na Europa, especificados para o seu local e enviados até lá. Só fornecimento, ou com instalação supervisionada.'))}</p></div>
+<div class="pcs">'''
+    HOME_IMG = {'playgrounds': 'castle', 'padel': 'padel-palms', 'fitness': 'fit-3', 'urban-furniture': 'urb-4', 'shade': 'shade', 'turf-flooring': 'flooring', 'seating': 'seats'}
     for p in PRODUCTS:
-        s += f'<a class="card" href="{url(p["slug"])}">{img(p["img"], L(p["name"]))}<div class="b"><h3>{L(p["name"])}</h3><p>{L(p["short"])}</p><span class="more">{L(C["discover"])}</span></div></a>'
-    s += f'<div class="card soon"><span class="pill" style="background:#fff">{L(C["soon"])}</span><h3>{L(C["soon_items"])}</h3></div></div></div></section>'
+        s += f'<a class="pc rv" href="{url(p["slug"])}"><img src="{IMG}{HOME_IMG[p["slug"]]}.jpg" alt="" loading="lazy" width="1200" height="800"><span><b>{L(p["name"])}</b><small>{L(p["short"])}</small></span></a>'
+    s += f'<div class="pc soon rv"><span class="k">{L(C["soon"])}</span><b>{L(C["soon_items"])}</b><small>{L(X("Ask us now to be first in line.","Demandez-nous dès maintenant pour être les premiers.","Fale connosco já para ser dos primeiros."))}</small></div></div></div></section>'
+    secs = [X('Hotels & resorts','Hôtels & resorts','Hotéis & resorts'), X('Municipalities','Collectivités','Municípios'), X('Schools','Écoles','Escolas'), X('Sports & padel clubs','Clubs de sport & padel','Clubes de desporto & padel'),
+            X('Developers','Promoteurs','Promotores'), X('Architects & landscapers','Architectes & paysagistes','Arquitetos & paisagistas'), X('Campsites','Campings','Parques de campismo'), X('Condominiums','Copropriétés','Condomínios')]
+    s += f'<section class="sec"><div class="wrap rv"><span class="kick">{L(X("Who we work with","Nos clients","Com quem trabalhamos"))}</span><ul class="chips2">' + ''.join(f'<li>{L(x)}</li>' for x in secs) + '</ul></div></section>'
     why = [(X('Certified to EN standards','Certifié selon les normes EN','Certificado pelas normas EN'), X('EN 1176 playgrounds, EN 16630 fitness, from ISO 9001 and ISO 14001 manufacturers.','Aires de jeux EN 1176, fitness EN 16630, fabricants ISO 9001 et ISO 14001.','Parques EN 1176, fitness EN 16630, de fabricantes ISO 9001 e ISO 14001.')),
            (X('Built for sun, salt and wind','Conçu pour le soleil, le sel et le vent','Feito para sol, sal e vento'), X('Anti-corrosion finishes and site-specific wind reports for coastal and tropical projects.','Finitions anticorrosion et rapports de vent pour les projets côtiers et tropicaux.','Acabamentos anticorrosão e relatórios de vento para projetos costeiros e tropicais.')),
            (X('Tender-ready paperwork','Dossiers prêts pour les appels d’offres','Documentação pronta para concursos'), X('Technical sheets, certificates, packing lists and customs codes for every order.','Fiches techniques, certificats, listes de colisage et codes douaniers pour chaque commande.','Fichas técnicas, certificados, listas de embalagem e códigos aduaneiros em cada encomenda.')),
-           (X('Supply or full project','Fourniture ou projet complet','Fornecimento ou projeto completo'), X('Supply only, or supply with supervised installation by the manufacturer’s specialists.','Fourniture seule, ou avec installation supervisée par les spécialistes du fabricant.','Só fornecimento, ou com instalação supervisionada pelos especialistas do fabricante.'))]
-    s += '<section class="sec"><div class="wrap g4 why">' + ''.join(f'<div><h3>{L(a)}</h3><p>{L(b)}</p></div>' for a, b in why) + '</div></section>'
-    s += f'''<section class="sec"><div class="wrap"><div class="band"><div class="in"><h2>{L(X('How much does a padel court cost?','Combien coûte un terrain de padel ?','Quanto custa um campo de padel?'))}</h2>
-<p>{L(X('Pick a model, the number of courts and a cover. Get an indicative budget instantly.','Choisissez un modèle, le nombre de terrains et une couverture. Obtenez un budget indicatif immédiatement.','Escolha o modelo, o número de campos e a cobertura. Obtenha um orçamento indicativo de imediato.'))}</p>
-<a class="btn light" href="{url('padel')}#estimator">{L(X('Open the estimator →','Ouvrir l’estimateur →','Abrir o estimador →'))}</a></div>{img('court-panoramic', 'Panoramic padel court')}</div></div></section>'''
-    aud = [(X('Hotels & resorts','Hôtels & resorts','Hotéis & resorts'), X('Kids clubs, padel and fitness that match a premium guest experience.','Mini-clubs, padel et fitness à la hauteur d’une expérience haut de gamme.','Kids clubs, padel e fitness à altura de uma experiência premium.')),
-           (X('Padel & sports clubs','Clubs de padel & de sport','Clubes de padel & desporto'), X('Courts, covers, turf and grandstands with wind reports.','Terrains, couvertures, gazon et tribunes avec rapports de vent.','Campos, coberturas, relva e bancadas com relatórios de vento.')),
-           (X('Developers & architects','Promoteurs & architectes','Promotores & arquitetos'), X('Community playgrounds, gyms and street furniture specified to EN standards.','Aires de jeux, salles de sport et mobilier urbain conformes aux normes EN.','Parques, ginásios e mobiliário urbano especificados segundo as normas EN.')),
-           (X('Public sector','Secteur public','Setor público'), X('Parks, schools and cities, with tender documentation.','Parcs, écoles et villes, avec les dossiers d’appels d’offres.','Parques, escolas e cidades, com documentação para concursos.'))]
-    s += f'<section class="sec"><div class="wrap"><div class="head"><div class="t"><span class="pill">{L(X("Who we work with","Nos clients","Com quem trabalhamos"))}</span><h2>{L(X("Spaces people use every day","Des espaces utilisés chaque jour","Espaços usados todos os dias"))}</h2></div></div><div class="g4">' + ''.join(f'<div class="card" style="padding:26px;gap:8px"><h3>{L(a)}</h3><p class="muted" style="font-size:15px">{L(b)}</p></div>' for a, b in aud) + '</div></div></section>'
-    s += f'''<section class="sec"><div class="wrap"><div class="head"><div class="t"><span class="pill">{L(C['projects'])}</span><h2>{L(X('Recent projects','Projets récents','Projetos recentes'))}</h2></div><a href="{url('projects')}" style="font-weight:700;text-decoration:none">{L(X('See all projects →','Voir tous les projets →','Ver todos os projetos →'))}</a></div>
-<div class="feat"><div class="ph">{img('wide','Playground')}{img('bridge','Balance bridge')}{img('gauge','Early-years equipment')}</div><div class="b"><span class="pill" style="align-self:flex-start">{L(X('Education · Mauritius','Éducation · Maurice','Educação · Maurícia'))}</span><h3 style="font-size:28px">{L(X('École du Nord, international school','École du Nord, école internationale','École du Nord, escola internacional'))}</h3><p class="muted">{L(X('Wooden play towers with stainless steel slides, a balance bridge and early-years equipment, supplied from Spain and installed on a coastal site.','Tours de jeux en bois avec toboggans inox, pont d’équilibre et équipements petite enfance, fournis depuis l’Espagne et installés sur un site côtier.','Torres de jogo em madeira com escorregas em inox, ponte de equilíbrio e equipamentos para a primeira infância, fornecidos a partir de Espanha num local costeiro.'))}</p></div></div>{logos()}</div></section>'''
-    s += cta()
+           (X('Supply or full project','Fourniture ou projet complet','Fornecimento ou projeto completo'), X('Supply only, or supply with supervised installation by specialists.','Fourniture seule, ou avec installation supervisée par des spécialistes.','Só fornecimento, ou com instalação supervisionada por especialistas.'))]
+    s += '<section class="sec"><div class="wrap g4 why">' + ''.join(f'<div class="rv"><h3>{L(a)}</h3><p>{L(b)}</p></div>' for a, b in why) + '</div></section>'
+    s += f'''<section class="sec"><div class="wrap"><div class="eb rv"><div class="in"><span class="kick">{L(C['estimator'])}</span>
+<h2>{L(X('Price your padel club in <em>one minute</em>.','Chiffrez votre club de padel en <em>une minute</em>.','Orçamente o seu clube de padel em <em>um minuto</em>.'))}</h2>
+<p>{L(X('Choose the court, the number of courts, a cover and installation. You get a budget range straight away.','Choisissez le terrain, le nombre de terrains, une couverture et l’installation. Vous obtenez une fourchette de budget immédiatement.','Escolha o campo, o número de campos, a cobertura e a instalação. Obtém logo um intervalo de orçamento.'))}</p>
+<div class="from"><span>{L(X('Courts from','Terrains dès','Campos desde'))}</span><b>{'€21,040' if lang == 'en' else '21 040 €'}</b><span>{L(X('excl. VAT','HT','sem IVA'))}</span></div>
+<a class="btn" href="{url('padel')}#estimator">{L(X('Open the estimator →','Ouvrir l’estimateur →','Abrir o estimador →'))}</a></div>
+<div class="ph"><img src="{IMG}cover-aerial.jpg" alt="{L(X('Covered padel courts seen from above','Terrains de padel couverts vus du ciel','Campos de padel cobertos vistos de cima'))}" loading="lazy" width="1600" height="820"></div></div></div></section>
+<section class="sec end"><div class="wrap ctap"><div class="ph rv"><img src="{IMG}urb-2.jpg" alt="{L(X('Benches on a beach promenade at sunset','Bancs sur une promenade de plage au coucher du soleil','Bancos num passeio de praia ao pôr do sol'))}" loading="lazy" width="1200" height="800"></div>
+<div class="t rv"><h2>{L(X('Tell us about your <span class="hl soft">site</span>.','Parlez-nous de votre <span class="hl soft">site</span>.','Fale-nos do seu <span class="hl soft">espaço</span>.'))}</h2>
+<p class="muted lead">{L(X('Four quick questions and you get a first proposal within 48 hours. Or talk it through on a 15-minute call.','Quatre questions rapides et vous recevez une première proposition sous 48 heures. Ou parlons-en lors d’un appel de 15 minutes.','Quatro perguntas rápidas e recebe uma primeira proposta em 48 horas. Ou fale connosco numa chamada de 15 minutos.'))}</p>
+<div class="ctas"><a class="btn" href="{url('contact')}">{L(C['cta_b'])}</a><a class="btn line" href="{CAL}" target="_blank" rel="noopener">{L(C['call'])}</a></div>
+<span class="muted small"><a href="mailto:spaces@permanentsummer.co">spaces@permanentsummer.co</a> · <a href="tel:+351924477353">+351 924 477 353</a> · <a href="https://wa.me/351924477353">WhatsApp</a></span></div></div></section>'''
     return (L(X('Permanent Summer Spaces | Playgrounds, padel courts & outdoor fitness made in Europe','Permanent Summer Spaces | Aires de jeux, padel & fitness extérieur fabriqués en Europe','Permanent Summer Spaces | Parques infantis, padel & fitness exterior fabricados na Europa')),
             L(X('Certified European playgrounds, padel courts and covers, outdoor fitness, urban furniture, shade, turf and seating for hotels, clubs, developers and public projects.','Aires de jeux, terrains et couvertures de padel, fitness extérieur, mobilier urbain, ombrage, gazon et tribunes européens certifiés pour hôtels, clubs, promoteurs et projets publics.','Parques infantis, campos e coberturas de padel, fitness, mobiliário urbano, sombra, relva e bancadas europeus certificados para hotéis, clubes, promotores e projetos públicos.')),
             s, None)
