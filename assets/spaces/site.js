@@ -86,3 +86,30 @@ if(gf){
   d.addEventListener('click',function(e){if(e.target===d)d.close()});
  });
 })();
+
+/* ---------- Stage 1: header, hero slider, scroll reveal ---------- */
+(function(){
+ var RM=window.matchMedia('(prefers-reduced-motion: reduce)');
+ // header turns solid after scrolling past the hero top
+ var top=document.querySelector('.top.over');
+ if(top){var f=function(){top.classList.toggle('solid',window.scrollY>40||document.querySelector('.nav.open'))};f();window.addEventListener('scroll',f,{passive:true});
+  var bg=document.querySelector('.burger');if(bg)bg.addEventListener('click',function(){setTimeout(f,0)});}
+ // hero slider: crossfade, pauses when hidden or with reduced motion
+ var hs=document.querySelector('.hs');
+ if(hs){
+  var im=[].slice.call(hs.querySelectorAll(':scope>img')),bt=[].slice.call(hs.querySelectorAll('.bars button')),cap=hs.querySelector('.hs-cap'),i=0,t=null;
+  var show=function(k){i=(k+im.length)%im.length;im.forEach(function(x,j){x.classList.toggle('on',j===i);if(j===i)x.loading='eager'});
+   bt.forEach(function(x,j){if(j===i)x.setAttribute('aria-current','true');else x.removeAttribute('aria-current')});if(cap)cap.textContent=im[i].dataset.cap||''};
+  var run=function(){clearInterval(t);t=null;if(!RM.matches&&!document.hidden)t=setInterval(function(){show(i+1)},6000)};
+  bt.forEach(function(x,j){x.addEventListener('click',function(){show(j);run()})});
+  if(im[1])im[1].loading='eager';
+  RM.addEventListener&&RM.addEventListener('change',run);document.addEventListener('visibilitychange',run);run();
+ }
+ // reveal on scroll (content is never hidden without JS or with reduced motion)
+ var rv=[].slice.call(document.querySelectorAll('.rv'));
+ if(rv.length&&'IntersectionObserver' in window&&!RM.matches){
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  rv.forEach(function(x){io.observe(x)});
+ }
+})();
