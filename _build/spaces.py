@@ -304,7 +304,7 @@ def page_product(p):
     s += f'<section id="ranges" class="sec"><div class="wrap"><div class="head"><div class="t"><span class="pill">{L(C["ranges"])}</span><h2>{L(X("What we supply","Ce que nous fournissons","O que fornecemos"))}</h2></div><div class="chips" aria-label="{L(C["standards"])}">' + ''.join(f'<span>{c}</span>' for c in p['chips']) + '</div></div><div class="g3">'
     s += ''.join(f'<div class="card" style="padding:26px;gap:8px"><h3>{L(a)}</h3><p class="muted" style="font-size:15px">{L(b)}</p></div>' for a, b in p['ranges']) + '</div></div></section>'
     if p.get('rng'):
-        s += f'<section class="sec"><div class="wrap"><h2 class="rg-t">{L(p["rng_t"])}</h2><div class="rg{" ph" if p.get("rng_photo") else ""}{" c3" if len(p["rng"]) == 6 else ""}">' + ''.join(f'<a href="{url("contact")}?p={p["slug"]}"><span class="im">{img(k, L(t))}</span><b>{L(t)}</b></a>' for k, t in p['rng']) + '</div></div></section>'
+        s += f'<section class="sec"><div class="wrap"><h2 class="rg-t">{L(p["rng_t"])}</h2><div class="rg{" ph" if p.get("rng_photo") else ""}{" c6" if len(p["rng"]) == 6 and not p.get("rng_photo") else ""}">' + ''.join(f'<a href="{url("contact")}?p={p["slug"]}"><span class="im">{img(k, L(t))}</span><b>{L(t)}</b></a>' for k, t in p['rng']) + '</div></div></section>'
     if p['gal']:
         s += f'<section class="sec"><div class="wrap"><div class="head"><div class="t"><span class="pill">{L(C["gallery"])}</span></div>'
         s += '</div><div class="gal">' + ''.join(f'<figure>{img(g, L(p["name"]))}</figure>' for g in p['gal']) + f'</div><p class="muted" style="font-size:13px;margin-top:12px">{L(C["photo_credit"])}</p></div></section>'
