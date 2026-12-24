@@ -164,6 +164,9 @@ def head(title, desc, slug, extra=''):
 <meta property="og:url" content="{SITE}{url(slug)}">
 <meta property="og:image" content="{SITE}{IMG}wide.jpg">
 <meta name="theme-color" content="#F3EDE3">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/spaces/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/spaces/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/spaces/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,400&family=Jost:wght@500&display=swap">
@@ -265,9 +268,13 @@ def page_home():
     for p in PRODUCTS:
         s += f'<a class="pc rv" href="{url(p["slug"])}"><img {rimg(HOME_IMG[p["slug"]], "(max-width:720px) 100vw, (max-width:1100px) 50vw, 25vw")} alt="" loading="lazy" width="1100" height="733"><span><b>{L(p["name"])}</b><small>{L(p["short"])}</small></span></a>'
     s += f'<div class="pc soon rv"><span class="k">{L(C["soon"])}</span><b>{L(C["soon_items"])}</b><small>{L(X("Ask us now to be first in line.","Demandez-nous dès maintenant pour être les premiers.","Fale connosco já para ser dos primeiros."))}</small></div></div></div></section>'
-    secs = [X('Hotels & resorts','Hôtels & resorts','Hotéis & resorts'), X('Municipalities','Collectivités','Municípios'), X('Schools','Écoles','Escolas'), X('Sports & padel clubs','Clubs de sport & padel','Clubes de desporto & padel'),
-            X('Developers','Promoteurs','Promotores'), X('Architects & landscapers','Architectes & paysagistes','Arquitetos & paisagistas'), X('Campsites','Campings','Parques de campismo'), X('Condominiums','Copropriétés','Condomínios')]
-    s += f'<section class="sec"><div class="wrap rv"><span class="kick">{L(X("Who we work with","Nos clients","Com quem trabalhamos"))}</span><ul class="chips2">' + ''.join(f'<li>{L(x)}</li>' for x in secs) + '</ul></div></section>'
+    secs = [(X('Hotels & resorts','Hôtels & resorts','Hotéis & resorts'), X('Kids’ clubs, padel, fitness','Clubs enfants, padel, fitness','Clubes infantis, padel, fitness')),
+            (X('Municipalities','Collectivités','Municípios'), X('Parks, promenades, play areas','Parcs, promenades, aires de jeux','Parques, passeios, áreas de jogo')),
+            (X('Schools','Écoles','Escolas'), X('Durable play and sport','Jeux et sport durables','Jogo e desporto duradouros')),
+            (X('Sports & padel clubs','Clubs de sport & padel','Clubes de desporto & padel'), X('Courts, covers, turf','Terrains, couvertures, gazon','Campos, coberturas, relva')),
+            (X('Developers','Promoteurs','Promotores'), X('Amenities for residences','Équipements pour résidences','Equipamentos para residências')),
+            (X('Architects & landscapers','Architectes & paysagistes','Arquitetos & paisagistas'), X('Specs, plans, documents','Prescriptions, plans, documents','Especificações, plantas, documentos'))]
+    s += f'<section class="sec"><div class="wrap rv"><span class="kick">{L(X("Who we work with","Nos clients","Com quem trabalhamos"))}</span><ul class="secs">' + ''.join(f'<li><b>{L(t)}</b><span>{L(d)}</span></li>' for t, d in secs) + '</ul></div></section>'
     why = [(X('Certified to EN standards','Certifié selon les normes EN','Certificado pelas normas EN'), X('EN 1176 playgrounds, EN 16630 fitness, from ISO 9001 and ISO 14001 manufacturers.','Aires de jeux EN 1176, fitness EN 16630, fabricants ISO 9001 et ISO 14001.','Parques EN 1176, fitness EN 16630, de fabricantes ISO 9001 e ISO 14001.')),
            (X('Built for sun, salt and wind','Conçu pour le soleil, le sel et le vent','Feito para sol, sal e vento'), X('Anti-corrosion finishes and site-specific wind reports for coastal and tropical projects.','Finitions anticorrosion et rapports de vent pour les projets côtiers et tropicaux.','Acabamentos anticorrosão e relatórios de vento para projetos costeiros e tropicais.')),
            (X('Tender-ready paperwork','Dossiers prêts pour les appels d’offres','Documentação pronta para concursos'), X('Technical sheets, certificates, packing lists and customs codes for every order.','Fiches techniques, certificats, listes de colisage et codes douaniers pour chaque commande.','Fichas técnicas, certificados, listas de embalagem e códigos aduaneiros em cada encomenda.')),
@@ -279,7 +286,7 @@ def page_home():
 <div class="from"><span>{L(X('Courts from','Terrains dès','Campos desde'))}</span><b>{'€21,040' if lang == 'en' else '21 040 €'}</b><span>{L(X('excl. VAT','HT','sem IVA'))}</span></div>
 <a class="btn" href="{url('padel')}#estimator">{L(X('Open the estimator →','Ouvrir l’estimateur →','Abrir o estimador →'))}</a></div>
 <div class="ph"><img src="{IMG}cover-aerial.jpg" alt="{L(X('Covered padel courts seen from above','Terrains de padel couverts vus du ciel','Campos de padel cobertos vistos de cima'))}" loading="lazy" width="1600" height="820"></div></div></div></section>
-<section class="sec end"><div class="wrap ctap"><div class="ph rv"><img {rimg('ag/urb-wave')} alt="{L(X('Wave-shaped outdoor lounger','Transat d’extérieur en forme de vague','Espreguiçadeira exterior em forma de onda'))}" loading="lazy" width="1600" height="1066"></div>
+<section class="sec end"><div class="wrap ctap"><div class="ph rv"><img {rimg('proj/cascavelle-3')} alt="{L(X('Themed playground delivered at Cascavelle, Mauritius','Aire de jeux thématique livrée à Cascavelle, Maurice','Parque infantil temático entregue em Cascavelle, Maurícia'))}" loading="lazy" width="1600" height="1094"></div>
 <div class="t rv"><h2>{L(X('Tell us about your <span class="hl soft">site</span>.','Parlez-nous de votre <span class="hl soft">site</span>.','Fale-nos do seu <span class="hl soft">espaço</span>.'))}</h2>
 <p class="muted lead">{L(X('Four quick questions and you get a first proposal within 48 hours. Or talk it through on a 15-minute call.','Quatre questions rapides et vous recevez une première proposition sous 48 heures. Ou parlons-en lors d’un appel de 15 minutes.','Quatro perguntas rápidas e recebe uma primeira proposta em 48 horas. Ou fale connosco numa chamada de 15 minutos.'))}</p>
 <div class="ctas"><a class="btn" href="{url('contact')}">{L(C['cta_b'])}</a><a class="btn line" href="{CAL}" target="_blank" rel="noopener">{L(C['call'])}</a></div>
@@ -415,7 +422,7 @@ def page_projects():
         if not p['n']: continue
         lg = f'<img src="{IMG}client-{p["logo"]}.png" alt="" style="height:56px;width:auto;align-self:flex-start">' if p['logo'] else ''
         # skip photos already shown on the home hero (never show a photo twice on visible pages)
-        gal = ''.join(f'<img src="{PIMG}{p["slug"]}-{i}.jpg" alt="{esc(L(p["name"]))} {i}" loading="lazy" width="1600" height="1200">' for i in range(1, p['n'] + 1) if f'{p["slug"]}-{i}' != 'cascavelle-1')  # shown on the playgrounds page
+        gal = ''.join(f'<img src="{PIMG}{p["slug"]}-{i}.jpg" alt="{esc(L(p["name"]))} {i}" loading="lazy" width="1600" height="1200">' for i in range(1, p['n'] + 1) if f'{p["slug"]}-{i}' not in ('cascavelle-1', 'cascavelle-3'))  # shown on the playgrounds page
         s += f'<section class="sec" id="{p["slug"]}"><div class="wrap"><div class="pj"><div class="pj-t">{lg}<span class="w">{L(p["sec"])}</span><h2>{L(p["name"])}</h2><p class="muted">{L(p["d"])}</p><a href="{p["link"]}" target="_blank" rel="noopener" style="font-weight:700;text-decoration:none">{L(X("Client website ↗","Site du client ↗","Site do cliente ↗"))}</a></div><div class="pj-g">{gal}</div></div></div></section>'
     cards = ''
     for p in PROJ:
