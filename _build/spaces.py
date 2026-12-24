@@ -57,9 +57,9 @@ C = {
 
 # ------------------------------------------------------------------ products
 PRODUCTS = [
- dict(slug='playgrounds', img='monster', name=X('Playgrounds', 'Aires de jeux', 'Parques infantis'),
-  short=X('EN 1176 play structures for schools, hotels, parks and residences.', 'Structures de jeux EN 1176 pour écoles, hôtels, parcs et résidences.', 'Estruturas de jogo EN 1176 para escolas, hotéis, parques e condomínios.'),
-  h1=X('Playgrounds children love, built to EN 1176.', 'Des aires de jeux que les enfants adorent, conformes EN 1176.', 'Parques infantis que as crianças adoram, conformes à EN 1176.'),
+ dict(slug='playgrounds', img='proj/cascavelle-1', name=X('Playgrounds', 'Aires de jeux', 'Parques infantis'),
+  short=X('EU-certified play structures for schools, hotels, parks and residences.', 'Structures de jeux certifiées aux normes européennes pour écoles, hôtels, parcs et résidences.', 'Estruturas de jogo certificadas pelas normas europeias para escolas, hotéis, parques e condomínios.'),
+  h1=X('Playgrounds children love, built to EU standards.', 'Des aires de jeux que les enfants adorent, conformes aux normes européennes.', 'Parques infantis que as crianças adoram, conformes às normas europeias.'),
   intro=X('From early-years play to giant themed structures: wooden, steel and HDPE equipment made in Spain, certified and designed for heavy daily use in schools, hotels, public parks and residential projects.',
           'De la petite enfance aux grandes structures thématiques : équipements en bois, acier et PEHD fabriqués en Espagne, certifiés et conçus pour un usage quotidien intensif dans les écoles, hôtels, parcs publics et résidences.',
           'Da primeira infância às grandes estruturas temáticas: equipamentos em madeira, aço e PEAD fabricados em Espanha, certificados e pensados para uso diário intensivo em escolas, hotéis, parques públicos e condomínios.'),
@@ -70,13 +70,13 @@ PRODUCTS = [
           (X('Swings, spinners & springs','Balançoires, tourniquets & ressorts','Baloiços, carrosséis & molas'),X('The classics, in stainless steel and HDPE.','Les classiques, en inox et PEHD.','Os clássicos, em inox e PEAD.')),
           (X('Inclusive play','Jeux inclusifs','Jogos inclusivos'),X('Wheelchair-accessible equipment for everyone.','Équipements accessibles aux fauteuils roulants.','Equipamentos acessíveis a cadeiras de rodas.')),
           (X('Rope circuits & mazes','Parcours de cordes & labyrinthes','Circuitos de cordas & labirintos'),X('Balance and climbing challenges for older children.','Défis d’équilibre et d’escalade pour les plus grands.','Desafios de equilíbrio e escalada para os mais velhos.'))],
-  chips=['EN 1176','EN 1177','ISO 9001','ISO 14001'], gal=['castle','park','ropes','zipline','juga'], logo='agapito',
+  chips=['EN 1176','EN 1177','ISO 9001','ISO 14001'], gal=['ag/play-castle','ag/play-spooky','ag/play-carousel','ag/play-robot','ag/play-swing'], logo='agapito',
   faq=[(X('Do you supply certificates for each item?','Fournissez-vous les certificats de chaque équipement ?','Fornecem certificados para cada equipamento?'),X('Yes. Every item comes with its EN 1176 certificate, technical sheet and installation manual.','Oui. Chaque équipement est livré avec son certificat EN 1176, sa fiche technique et sa notice de montage.','Sim. Cada equipamento inclui o certificado EN 1176, ficha técnica e manual de montagem.')),
        (X('Which surfacing do I need under a playground?','Quel sol faut-il sous une aire de jeux ?','Que piso é necessário num parque infantil?'),X('It depends on the fall height of each item. We recommend EPDM rubber or synthetic turf on shock pads; see our safety flooring range.','Cela dépend de la hauteur de chute de chaque jeu. Nous recommandons un sol EPDM ou un gazon sur sous-couche amortissante ; voir nos sols de sécurité.','Depende da altura de queda de cada equipamento. Recomendamos piso EPDM ou relva sobre base amortecedora; veja os nossos pisos de segurança.')),
        (X('Is it suitable near the sea?','Est-ce adapté au bord de mer ?','É adequado junto ao mar?'),X('Yes, with stainless steel, HDPE panels and treated timber. Tell us your site and we will pick the right finishes.','Oui, avec de l’inox, des panneaux PEHD et du bois traité. Indiquez-nous votre site et nous choisirons les bonnes finitions.','Sim, com inox, painéis em PEAD e madeira tratada. Indique-nos o local e escolhemos os acabamentos certos.'))]),
  dict(slug='padel', img='padel-palms', name=X('Padel courts & covers', 'Terrains & couvertures de padel', 'Campos & coberturas de padel'),
   short=X('Classic and panoramic courts, aluminium covers.', 'Terrains classiques et panoramiques, couvertures en aluminium.', 'Campos clássicos e panorâmicos, coberturas em alumínio.')),
- dict(slug='fitness', img='fit-1', name=X('Outdoor fitness', 'Fitness extérieur', 'Fitness ao ar livre'),
+ dict(slug='fitness', img='ag/fit-calis', name=X('Outdoor fitness', 'Fitness extérieur', 'Fitness ao ar livre'),
   short=X('Outdoor gyms, calisthenics and senior parks.', 'Salles de sport extérieures, calisthénie et parcs seniors.', 'Ginásios ao ar livre, calistenia e parques seniores.'),
   h1=X('Outdoor gyms people actually use.', 'Des salles de sport en plein air vraiment utilisées.', 'Ginásios ao ar livre que as pessoas realmente usam.'),
   intro=X('Calisthenics parks, street workout, variable-load gyms and senior circuits, certified to EN 16630 and built for public spaces, hotels and residential projects.',
@@ -89,10 +89,10 @@ PRODUCTS = [
           (X('Parkour & OCR','Parkour & OCR','Parkour & OCR'),X('Obstacle and ninja circuits for teens and adults.','Parcours d’obstacles et ninja pour ados et adultes.','Circuitos de obstáculos e ninja para jovens e adultos.')),
           (X('Fitness trails','Parcours santé','Circuitos de manutenção'),X('Stations along a path, park or resort.','Stations le long d’un chemin, d’un parc ou d’un resort.','Estações ao longo de um percurso, parque ou resort.')),
           (X('Multisport courts','Terrains multisports','Campos polidesportivos'),X('Anti-vandal courts for football and basketball.','Terrains antivandales pour football et basket.','Campos antivandalismo para futebol e basquetebol.'))],
-  chips=['EN 16630','EN 16899','ISO 9001'], gal=['fit-2','fit-3','fit-4','fit-5','fit-6','calis'], logo='agapito',
+  chips=['EN 16630','EN 16899','ISO 9001'], gal=['ag/fit-calis2','ag/fit-senior','ag/fit-gym','ag/fit-court','ag/fit-court3'], logo='agapito',
   faq=[(X('Can hotel guests use it without a coach?','Les clients d’un hôtel peuvent-ils l’utiliser sans coach ?','Os hóspedes podem usar sem treinador?'),X('Yes. Each station has an instruction panel and QR codes with exercise videos.','Oui. Chaque appareil a un panneau d’instructions et des QR codes avec vidéos d’exercices.','Sim. Cada aparelho tem painel de instruções e códigos QR com vídeos de exercícios.')),
        (X('What surface goes underneath?','Quel sol installer dessous ?','Que piso se coloca por baixo?'),X('EPDM rubber or turf on a shock pad, depending on the equipment and fall height.','Sol EPDM ou gazon sur sous-couche, selon l’équipement et la hauteur de chute.','Piso EPDM ou relva sobre base amortecedora, conforme o equipamento e a altura de queda.'))]),
- dict(slug='urban-furniture', img='urb-1', name=X('Urban furniture', 'Mobilier urbain', 'Mobiliário urbano'),
+ dict(slug='urban-furniture', img='ag/urb-benches', name=X('Urban furniture', 'Mobilier urbain', 'Mobiliário urbano'),
   short=X('Benches, tables, bins, planters and bike racks.', 'Bancs, tables, corbeilles, jardinières et range-vélos.', 'Bancos, mesas, papeleiras, floreiras e suportes de bicicletas.'),
   h1=X('Street furniture that lasts.', 'Du mobilier urbain qui dure.', 'Mobiliário urbano que dura.'),
   intro=X('Benches, tables, litter bins, planters, bollards, fountains and bike racks for cities, campuses, resorts and residential projects, including recycled-material series.',
@@ -105,7 +105,7 @@ PRODUCTS = [
           (X('Bike racks','Range-vélos','Suportes de bicicletas'),X('For bikes and scooters.','Pour vélos et trottinettes.','Para bicicletas e trotinetas.')),
           (X('Bollards','Bornes','Pilaretes'),X('Fixed and removable.','Fixes et amovibles.','Fixos e amovíveis.')),
           (X('Drinking fountains','Fontaines à boire','Bebedouros'),X('Accessible models for parks.','Modèles accessibles pour parcs.','Modelos acessíveis para parques.'))],
-  chips=['ISO 9001','ISO 14001'], gal=['urb-2','urb-3','urb-4','urb-5','urb-6','urb-7'], logo='agapito', faq=[]),
+  chips=['ISO 9001','ISO 14001'], gal=['ag/urb-nature'], logo='agapito', faq=[]),
  dict(slug='shade', img='shade', name=X('Shade sails & nets', 'Voiles & filets d’ombrage', 'Velas & redes de sombra'),
   short=X('UV protection for play areas, terraces and car parks.', 'Protection UV pour aires de jeux, terrasses et parkings.', 'Proteção UV para parques infantis, esplanadas e estacionamentos.'),
   h1=X('Shade that keeps play areas cool.', 'De l’ombre pour garder les aires de jeux fraîches.', 'Sombra que mantém os parques frescos.'),
@@ -228,10 +228,14 @@ def faqblock(items):
     q = ''.join(f'<details><summary>{L(a)}</summary><p>{L(b)}</p></details>' for a, b in items)
     return f'<section class="sec"><div class="wrap faq"><div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start"><span class="pill">{L(C["faq"])}</span><h2>{L(C["faq_t"])}</h2><p class="muted">{L(C["faq_p"])}</p></div><div>{q}</div></div></section>'
 
-def rimg(k):
-    # responsive src/srcset: u/ photos ship in 1100 and 2000 px versions
+AGW = {"play-beach": 1600, "play-ship": 1600, "play-pirate": 1600, "play-pirate2": 1600, "play-aerial": 1600, "play-castle": 1600, "play-spooky": 2000, "play-carousel": 1600, "play-tower": 1600, "play-robot": 2000, "play-swing": 1600, "fit-palms": 1600, "fit-calis": 1600, "fit-calis2": 1600, "fit-calis3": 1600, "fit-gym": 2000, "fit-gym2": 1564, "fit-senior": 1600, "fit-street": 1600, "fit-court": 1600, "fit-court2": 1600, "fit-court3": 1600, "urb-loungers": 1600, "urb-wave": 1600, "urb-benches": 1600, "urb-nature": 1600, "about-veleta": 1600, "blog-surfacing": 1600, "blog-seaside": 1600, "blog-resort": 1800}
+
+def rimg(k, sizes='(max-width:1100px) 100vw, 60vw'):
+    # responsive src/srcset: u/ photos ship in 1100 and 2000 px versions, ag/ (Agapito) in 1100 and full (up to 2000)
+    if k.startswith('ag/'):
+        return f'src="{IMG}{k}-1100.jpg" srcset="{IMG}{k}-1100.jpg 1100w, {IMG}{k}-full.jpg {AGW[k[3:]]}w" sizes="{sizes}"'
     if k.startswith('u/'):
-        return f'src="{IMG}{k}-1100.jpg" srcset="{IMG}{k}-1100.jpg 1100w, {IMG}{k}-2000.jpg 2000w"'
+        return f'src="{IMG}{k}-1100.jpg" srcset="{IMG}{k}-1100.jpg 1100w, {IMG}{k}-2000.jpg 2000w" sizes="{sizes}"'
     return f'src="{IMG}{k}.jpg"'
 
 def img(k, alt, cls='', lazy=True, w=1600, h=1200):
@@ -240,11 +244,11 @@ def img(k, alt, cls='', lazy=True, w=1600, h=1200):
 # ------------------------------------------------------------------ pages
 def page_home():
     s = header('', over=True)
-    slides = [('u/play-modern', X('Modern playground with climbing hill and slide','Aire de jeux moderne avec colline d’escalade et toboggan','Parque infantil moderno com colina de escalada e escorrega'), X('Playgrounds','Aires de jeux','Parques infantis')),
+    slides = [('ag/play-beach', X('Beach playground with tube slides and palm trees','Aire de jeux de plage avec toboggans tubulaires et palmiers','Parque infantil de praia com escorregas tubulares e palmeiras'), X('Playgrounds','Aires de jeux','Parques infantis')),
               ('u/padel-blue', X('Panoramic padel courts','Terrains de padel panoramiques','Campos de padel panorâmicos'), X('Padel courts','Terrains de padel','Campos de padel')),
-              ('u/shade-sunset', X('Shade sails over a terrace at sunset','Voiles d’ombrage sur une terrasse au coucher du soleil','Velas de sombra num terraço ao pôr do sol'), X('Shade sails & UV nets','Voiles d’ombrage & filets UV','Velas de sombra & redes UV')),
-              ('u/resort-aerial', X('Resort gardens and pool seen from above','Jardins et piscine d’un resort vus du ciel','Jardins e piscina de um resort vistos de cima'), X('Hotels & resorts','Hôtels & resorts','Hotéis & resorts'))]
-    imgs = ''.join(f'<img {rimg(k)} sizes="100vw" alt="{esc(L(al))}" data-cap="{esc(L(cp))}"{" class=on fetchpriority=high" if i == 0 else " loading=lazy"} width="2000" height="1250">' for i, (k, al, cp) in enumerate(slides))
+              ('ag/fit-palms', X('Calisthenics park among palm trees','Parc de street workout entre les palmiers','Parque de calistenia entre palmeiras'), X('Outdoor fitness','Fitness extérieur','Fitness exterior')),
+              ('u/shade-sunset', X('Shade sails over a terrace at sunset','Voiles d’ombrage sur une terrasse au coucher du soleil','Velas de sombra num terraço ao pôr do sol'), X('Shade sails & UV nets','Voiles d’ombrage & filets UV','Velas de sombra & redes UV'))]
+    imgs = ''.join(f'<img {rimg(k, "100vw")} alt="{esc(L(al))}" data-cap="{esc(L(cp))}"{" class=on fetchpriority=high" if i == 0 else " loading=lazy"} width="2000" height="1250">' for i, (k, al, cp) in enumerate(slides))
     bars = ''.join(f'<button type="button" aria-label="{L(X("Show photo","Voir la photo","Ver foto"))} {i+1}"{" aria-current=true" if i == 0 else ""}><span></span></button>' for i in range(len(slides)))
     s += f'''<section class="hs" aria-roledescription="carousel" aria-label="{L(X('Project photos','Photos de projets','Fotos de projetos'))}">{imgs}
 <div class="in"><div class="txt"><span class="cap">{L(X('European-made outdoor equipment','Équipements extérieurs fabriqués en Europe','Equipamentos exteriores fabricados na Europa'))}</span>
@@ -252,14 +256,14 @@ def page_home():
 <p>{L(X('Playgrounds, padel courts, outdoor fitness and urban furniture for hotels, municipalities, schools and developers.','Aires de jeux, terrains de padel, fitness extérieur et mobilier urbain pour hôtels, collectivités, écoles et promoteurs.','Parques infantis, campos de padel, fitness exterior e mobiliário urbano para hotéis, municípios, escolas e promotores.'))}</p>
 <div class="ctas"><a class="btn" href="{url('contact')}">{L(C['cta_b'])}</a><a class="btn glass" href="{CAL}" target="_blank" rel="noopener">{L(C['call'])}</a></div></div>
 <div class="ctl"><span class="hs-cap" aria-live="polite">{esc(L(slides[0][2]))}</span><div class="bars">{bars}</div></div></div></section>
-<section class="strip"><div class="wrap"><p>{L(X('Supplying projects in the Indian Ocean, Africa and Europe','Nous équipons des projets dans l’océan Indien, en Afrique et en Europe','Fornecemos projetos no Oceano Índico, em África e na Europa'))}</p>{clients(False)}</div></section>
+<section class="strip"><div class="wrap"><p>{L(X('Supplying projects in the Indian Ocean, Africa and Europe','Nous équipons des projets dans l’océan Indien, en Afrique et en Europe','Fornecemos projetos no Oceano Índico, em África e na Europa'))}</p>{clients(False, marquee=True)}</div></section>
 <section id="products" class="sec"><div class="wrap">
 <div class="head rv"><h2>{L(X('One supplier for the <span class="hl soft">whole</span> outdoor space.','Un seul fournisseur pour <span class="hl soft">tout</span> l’espace extérieur.','Um só fornecedor para <span class="hl soft">todo</span> o espaço exterior.'))}</h2>
 <p class="muted lead">{L(X('Equipment made in Europe, specified for your site and shipped to it. Supply only, or with supervised installation.','Des équipements fabriqués en Europe, adaptés à votre site et livrés jusqu’à lui. Fourniture seule ou avec installation supervisée.','Equipamentos fabricados na Europa, especificados para o seu local e enviados até lá. Só fornecimento, ou com instalação supervisionada.'))}</p></div>
 <div class="pcs">'''
-    HOME_IMG = {'playgrounds': 'u/play-towers', 'padel': 'u/padel-lounge', 'fitness': 'u/gym-park', 'urban-furniture': 'u/promenade', 'shade': 'u/shade-sails', 'turf-flooring': 'u/turf-villa', 'seating': 'u/seats-green'}
+    HOME_IMG = {'playgrounds': 'ag/play-pirate', 'padel': 'u/padel-lounge', 'fitness': 'ag/fit-street', 'urban-furniture': 'ag/urb-loungers', 'shade': 'u/shade-sails', 'turf-flooring': 'u/turf-villa', 'seating': 'u/seats-green'}
     for p in PRODUCTS:
-        s += f'<a class="pc rv" href="{url(p["slug"])}"><img {rimg(HOME_IMG[p["slug"]])} sizes="(max-width:720px) 100vw, (max-width:1100px) 50vw, 25vw" alt="" loading="lazy" width="1100" height="733"><span><b>{L(p["name"])}</b><small>{L(p["short"])}</small></span></a>'
+        s += f'<a class="pc rv" href="{url(p["slug"])}"><img {rimg(HOME_IMG[p["slug"]], "(max-width:720px) 100vw, (max-width:1100px) 50vw, 25vw")} alt="" loading="lazy" width="1100" height="733"><span><b>{L(p["name"])}</b><small>{L(p["short"])}</small></span></a>'
     s += f'<div class="pc soon rv"><span class="k">{L(C["soon"])}</span><b>{L(C["soon_items"])}</b><small>{L(X("Ask us now to be first in line.","Demandez-nous dès maintenant pour être les premiers.","Fale connosco já para ser dos primeiros."))}</small></div></div></div></section>'
     secs = [X('Hotels & resorts','Hôtels & resorts','Hotéis & resorts'), X('Municipalities','Collectivités','Municípios'), X('Schools','Écoles','Escolas'), X('Sports & padel clubs','Clubs de sport & padel','Clubes de desporto & padel'),
             X('Developers','Promoteurs','Promotores'), X('Architects & landscapers','Architectes & paysagistes','Arquitetos & paisagistas'), X('Campsites','Campings','Parques de campismo'), X('Condominiums','Copropriétés','Condomínios')]
@@ -275,7 +279,7 @@ def page_home():
 <div class="from"><span>{L(X('Courts from','Terrains dès','Campos desde'))}</span><b>{'€21,040' if lang == 'en' else '21 040 €'}</b><span>{L(X('excl. VAT','HT','sem IVA'))}</span></div>
 <a class="btn" href="{url('padel')}#estimator">{L(X('Open the estimator →','Ouvrir l’estimateur →','Abrir o estimador →'))}</a></div>
 <div class="ph"><img src="{IMG}cover-aerial.jpg" alt="{L(X('Covered padel courts seen from above','Terrains de padel couverts vus du ciel','Campos de padel cobertos vistos de cima'))}" loading="lazy" width="1600" height="820"></div></div></div></section>
-<section class="sec end"><div class="wrap ctap"><div class="ph rv"><img {rimg('u/bench-sea')} sizes="(max-width:1100px) 100vw, 55vw" alt="{L(X('Wooden bench by the sea','Banc en bois face à la mer','Banco de madeira junto ao mar'))}" loading="lazy" width="2000" height="1333"></div>
+<section class="sec end"><div class="wrap ctap"><div class="ph rv"><img {rimg('ag/urb-wave')} alt="{L(X('Wave-shaped outdoor lounger','Transat d’extérieur en forme de vague','Espreguiçadeira exterior em forma de onda'))}" loading="lazy" width="1600" height="1066"></div>
 <div class="t rv"><h2>{L(X('Tell us about your <span class="hl soft">site</span>.','Parlez-nous de votre <span class="hl soft">site</span>.','Fale-nos do seu <span class="hl soft">espaço</span>.'))}</h2>
 <p class="muted lead">{L(X('Four quick questions and you get a first proposal within 48 hours. Or talk it through on a 15-minute call.','Quatre questions rapides et vous recevez une première proposition sous 48 heures. Ou parlons-en lors d’un appel de 15 minutes.','Quatro perguntas rápidas e recebe uma primeira proposta em 48 horas. Ou fale connosco numa chamada de 15 minutos.'))}</p>
 <div class="ctas"><a class="btn" href="{url('contact')}">{L(C['cta_b'])}</a><a class="btn line" href="{CAL}" target="_blank" rel="noopener">{L(C['call'])}</a></div>
@@ -373,14 +377,21 @@ PROJ = [
 ]
 PIMG = '/assets/spaces/img/proj/'
 
-def clients(title=True):
+def clients(title=True, marquee=False):
     s = '<div class="clients">'
     if title: s += f'<span>{L(X("Trusted by","Ils nous font confiance","Confiam em nós"))}</span>'
-    s += '<div class="cl">'
-    for p in PROJ:
-        if not p['logo']: continue
-        s += f'<a href="{url("projects")}#{p["slug"]}" data-proj="{p["slug"]}" title="{esc(L(p["name"]))}"><img src="{IMG}client-{p["logo"]}.png" alt="{esc(L(p["name"]))}" loading="lazy"></a>'
-    return s + '</div></div>' + dialogs()
+    def row(copy=False):
+        r = '<div class="cl"' + (' aria-hidden="true"' if copy else '') + '>'
+        for p in PROJ:
+            if not p['logo']: continue
+            r += f'<a href="{url("projects")}#{p["slug"]}" data-proj="{p["slug"]}" title="{esc(L(p["name"]))}"' + (' tabindex="-1"' if copy else '') + f'><img src="{IMG}client-{p["logo"]}.png" alt="{"" if copy else esc(L(p["name"]))}" loading="lazy"></a>'
+        return r + '</div>'
+    if marquee:
+        # one line that slides; the second copy makes the loop seamless and is hidden from screen readers
+        s += f'<div class="marq"><div class="track">{row()}{row(True)}</div></div>'
+    else:
+        s += row()
+    return s + '</div>' + dialogs()
 
 def dialogs():
     out = ''
@@ -403,7 +414,8 @@ def page_projects():
     for p in PROJ:
         if not p['n']: continue
         lg = f'<img src="{IMG}client-{p["logo"]}.png" alt="" style="height:56px;width:auto;align-self:flex-start">' if p['logo'] else ''
-        gal = ''.join(f'<img src="{PIMG}{p["slug"]}-{i}.jpg" alt="{esc(L(p["name"]))} {i}" loading="lazy" width="1600" height="1200">' for i in range(1, p['n'] + 1))
+        # skip photos already shown on the home hero (never show a photo twice on visible pages)
+        gal = ''.join(f'<img src="{PIMG}{p["slug"]}-{i}.jpg" alt="{esc(L(p["name"]))} {i}" loading="lazy" width="1600" height="1200">' for i in range(1, p['n'] + 1) if f'{p["slug"]}-{i}' != 'cascavelle-1')  # shown on the playgrounds page
         s += f'<section class="sec" id="{p["slug"]}"><div class="wrap"><div class="pj"><div class="pj-t">{lg}<span class="w">{L(p["sec"])}</span><h2>{L(p["name"])}</h2><p class="muted">{L(p["d"])}</p><a href="{p["link"]}" target="_blank" rel="noopener" style="font-weight:700;text-decoration:none">{L(X("Client website ↗","Site du client ↗","Site do cliente ↗"))}</a></div><div class="pj-g">{gal}</div></div></div></section>'
     cards = ''
     for p in PROJ:
@@ -420,12 +432,109 @@ ART = dict(slug='padel-court-cost', img='u/padel-aerial',
     title=X('How much does a padel court really cost?','Combien coûte vraiment un terrain de padel ?','Quanto custa realmente um campo de padel?'),
     lead=X('Court models, covers, foundations, shipping and installation: every cost line explained, with real price ranges.','Modèles, couvertures, fondations, transport et installation : chaque poste expliqué, avec de vrais prix.','Modelos, coberturas, fundações, transporte e instalação: cada custo explicado, com preços reais.'))
 
+POSTS = [
+dict(slug='eu-playground-safety-standards', img='ag/blog-surfacing', date='2026-12-24',
+ cat=X('PLAYGROUNDS · STANDARDS','AIRES DE JEUX · NORMES','PARQUES INFANTIS · NORMAS'),
+ title=X('EU playground safety standards explained: EN 1176 and EN 1177','Normes européennes des aires de jeux : EN 1176 et EN 1177 expliquées','Normas europeias de parques infantis: EN 1176 e EN 1177 explicadas'),
+ lead=X('What the two European standards cover, what to ask your supplier for, and how inspections work once the playground is open.','Ce que couvrent les deux normes européennes, ce qu’il faut demander à votre fournisseur et comment fonctionnent les inspections une fois l’aire ouverte.','O que cobrem as duas normas europeias, o que pedir ao fornecedor e como funcionam as inspeções depois de o parque abrir.'),
+ body=X('''<p>Public tenders, hotel groups and insurers in Europe and beyond ask for the same thing: a playground built to the European standards. Two of them matter most, and they work together.</p>
+<h2>EN 1176: the equipment</h2><p>EN 1176 sets the safety rules for playground equipment. Part 1 covers the general requirements every item must meet: no head or finger traps, safe heights, guard rails and the free space around each piece. Parts 2 to 6 add rules for specific equipment: swings, slides, cableways, carousels and rocking items. Part 10 covers fully enclosed play equipment and part 11 spatial nets.</p>
+<p>Part 7 is the one owners often forget: it sets out how the playground must be installed, inspected, maintained and operated.</p>
+<h2>EN 1177: the ground underneath</h2><p>EN 1177 covers impact-absorbing surfaces. Each piece of equipment has a free height of fall, and the surface under it must be tested to cushion a fall from at least that height. The test measures the head injury criterion (HIC) and gives the surface a critical fall height. Poured rubber (EPDM), rubber tiles, sand, bark and synthetic turf with a shock pad can all comply, but only at the thickness shown in their test report.</p>
+<h2>What to ask your supplier for</h2><ul><li>A certificate for each item from an independent, accredited test body.</li><li>A technical sheet with the free height of fall and the safety zone dimensions.</li><li>The surfacing test report showing the critical fall height for the thickness you will install.</li><li>Installation and maintenance instructions.</li></ul>
+<h2>Inspections after opening</h2><p>EN 1176-7 recommends three levels of inspection: a routine visual check (daily to weekly in busy places), an operational inspection every one to three months, and an annual main inspection by a qualified inspector. Keep a written log: it is the first thing an insurer will ask for.</p>
+<div class="note">We supply equipment certified to EN 1176 and surfacing tested to EN 1177, with certificates and technical sheets for every order. <a href="{CONTACT}">Ask us for the documents for your project.</a></div>''',
+'''<p>Appels d’offres publics, groupes hôteliers et assureurs demandent la même chose : une aire de jeux conforme aux normes européennes. Deux normes comptent le plus, et elles fonctionnent ensemble.</p>
+<h2>EN 1176 : les équipements</h2><p>L’EN 1176 fixe les règles de sécurité des équipements de jeux. La partie 1 regroupe les exigences générales : pas de coincement de la tête ou des doigts, hauteurs sûres, garde-corps et espace libre autour de chaque équipement. Les parties 2 à 6 ajoutent des règles par type : balançoires, toboggans, tyroliennes, tourniquets et jeux à bascule. La partie 10 concerne les équipements entièrement fermés et la partie 11 les filets spatiaux.</p>
+<p>La partie 7 est souvent oubliée : elle décrit l’installation, l’inspection, l’entretien et l’exploitation de l’aire de jeux.</p>
+<h2>EN 1177 : le sol</h2><p>L’EN 1177 concerne les sols amortissants. Chaque équipement a une hauteur de chute libre, et le sol en dessous doit être testé pour amortir une chute d’au moins cette hauteur. L’essai mesure le critère de blessure à la tête (HIC) et donne au sol une hauteur de chute critique. Le caoutchouc coulé (EPDM), les dalles, le sable, l’écorce et le gazon synthétique avec sous-couche peuvent convenir, mais seulement à l’épaisseur indiquée dans leur rapport d’essai.</p>
+<h2>Ce qu’il faut demander au fournisseur</h2><ul><li>Un certificat par équipement délivré par un organisme indépendant accrédité.</li><li>Une fiche technique avec la hauteur de chute libre et les dimensions de la zone de sécurité.</li><li>Le rapport d’essai du sol indiquant la hauteur de chute critique pour l’épaisseur posée.</li><li>Les notices d’installation et d’entretien.</li></ul>
+<h2>Les inspections après l’ouverture</h2><p>L’EN 1176-7 recommande trois niveaux : un contrôle visuel de routine (quotidien à hebdomadaire sur les sites fréquentés), une inspection fonctionnelle tous les un à trois mois et une inspection principale annuelle par un contrôleur qualifié. Tenez un registre écrit : c’est la première chose que demandera un assureur.</p>
+<div class="note">Nous fournissons des équipements certifiés EN 1176 et des sols testés EN 1177, avec certificats et fiches techniques pour chaque commande. <a href="{CONTACT}">Demandez-nous les documents pour votre projet.</a></div>''',
+'''<p>Concursos públicos, grupos hoteleiros e seguradoras pedem o mesmo: um parque infantil conforme as normas europeias. Duas normas são as mais importantes, e funcionam em conjunto.</p>
+<h2>EN 1176: os equipamentos</h2><p>A EN 1176 define as regras de segurança dos equipamentos de jogo. A parte 1 reúne os requisitos gerais: sem aprisionamento de cabeça ou dedos, alturas seguras, guardas e espaço livre à volta de cada equipamento. As partes 2 a 6 acrescentam regras por tipo: baloiços, escorregas, slides, carrosséis e balancés. A parte 10 trata dos equipamentos totalmente fechados e a parte 11 das redes espaciais.</p>
+<p>A parte 7 é muitas vezes esquecida: define como o parque deve ser instalado, inspecionado, mantido e explorado.</p>
+<h2>EN 1177: o piso</h2><p>A EN 1177 trata dos pisos amortecedores. Cada equipamento tem uma altura de queda livre, e o piso por baixo tem de ser testado para amortecer uma queda de pelo menos essa altura. O ensaio mede o critério de lesão na cabeça (HIC) e dá ao piso uma altura crítica de queda. Borracha contínua (EPDM), placas de borracha, areia, casca e relva sintética com base amortecedora podem cumprir, mas só com a espessura indicada no relatório de ensaio.</p>
+<h2>O que pedir ao fornecedor</h2><ul><li>Um certificado por equipamento, emitido por um organismo independente acreditado.</li><li>Uma ficha técnica com a altura de queda livre e as dimensões da zona de segurança.</li><li>O relatório de ensaio do piso com a altura crítica de queda para a espessura instalada.</li><li>As instruções de instalação e manutenção.</li></ul>
+<h2>Inspeções depois da abertura</h2><p>A EN 1176-7 recomenda três níveis: uma verificação visual de rotina (diária a semanal em locais movimentados), uma inspeção operacional a cada um a três meses e uma inspeção principal anual por um inspetor qualificado. Mantenha um registo escrito: é a primeira coisa que a seguradora vai pedir.</p>
+<div class="note">Fornecemos equipamentos certificados pela EN 1176 e pisos testados pela EN 1177, com certificados e fichas técnicas em cada encomenda. <a href="{CONTACT}">Peça-nos os documentos para o seu projeto.</a></div>''')),
+
+dict(slug='outdoor-equipment-by-the-sea', img='ag/fit-calis3', date='2026-12-24',
+ cat=X('MATERIALS · COASTAL SITES','MATÉRIAUX · SITES CÔTIERS','MATERIAIS · LOCAIS COSTEIROS'),
+ title=X('Outdoor equipment by the sea: choosing materials that last','Équipements extérieurs en bord de mer : choisir des matériaux qui durent','Equipamentos exteriores junto ao mar: escolher materiais que duram'),
+ lead=X('Salt, sun and wind age outdoor equipment fast. Here is what to specify for beachfront hotels, promenades and island projects.','Le sel, le soleil et le vent vieillissent vite les équipements. Voici quoi prescrire pour les hôtels en front de mer, les promenades et les projets insulaires.','O sal, o sol e o vento envelhecem depressa os equipamentos. Eis o que especificar para hotéis à beira-mar, passeios marítimos e projetos em ilhas.'),
+ body=X('''<p>A playground or fitness park a few metres from the sea faces a harder life than one in a city park. Salt air eats into metal, UV light fades and weakens plastics, and wind loads everything that stands up. The good news: the right materials and a little maintenance make a big difference.</p>
+<h2>Steel: galvanised, then coated</h2><p>For structures, ask for hot-dip galvanised steel with a powder coating on top. The zinc layer protects the steel and the coating protects the zinc. Avoid plain painted steel near the sea.</p>
+<h2>Stainless steel: the right grade</h2><p>Stainless steel is not all the same. In marine air, grade AISI 316 resists corrosion much better than the more common AISI 304. It matters most for bolts, fixings and parts people touch.</p>
+<h2>Plastics and wood</h2><p>HDPE panels do not rust or rot, and UV-stabilised grades keep their colour for years, which makes them a strong choice for island and beach projects. Wood looks natural but needs certified, treated timber and regular care in salty, humid air.</p>
+<h2>Avoid mixing metals</h2><p>When two different metals touch in salty, humid air, one corrodes faster (galvanic corrosion). Use compatible fixings or insulating washers between them.</p>
+<h2>Plan for wind</h2><p>Shade sails, padel covers and tall structures must be designed for the wind on your site. Give your supplier the location early so the structure and foundations can be sized for it. For padel courts by the sea, our Reinforced model with anti-corrosion paint is built for these sites.</p>
+<h2>Simple maintenance</h2><ul><li>Rinse metal parts with fresh water from time to time, especially after storms.</li><li>Check and tighten fixings during routine inspections.</li><li>Touch up scratches in the coating before rust starts.</li></ul>
+<div class="note">Tell us where your project is and we will suggest the materials and finishes for that site. <a href="{CONTACT}">Start your project.</a></div>''',
+'''<p>Une aire de jeux ou un parc de fitness à quelques mètres de la mer a une vie plus dure qu’en ville. L’air salin attaque le métal, les UV décolorent et fragilisent les plastiques, et le vent sollicite tout ce qui est en hauteur. Bonne nouvelle : les bons matériaux et un peu d’entretien changent tout.</p>
+<h2>L’acier : galvanisé puis thermolaqué</h2><p>Pour les structures, demandez de l’acier galvanisé à chaud recouvert d’une peinture poudre. Le zinc protège l’acier et la peinture protège le zinc. Évitez l’acier simplement peint en bord de mer.</p>
+<h2>L’inox : la bonne nuance</h2><p>Tous les inox ne se valent pas. En air marin, la nuance AISI 316 résiste bien mieux à la corrosion que l’AISI 304, plus courante. C’est essentiel pour la visserie, les fixations et les pièces que l’on touche.</p>
+<h2>Plastiques et bois</h2><p>Les panneaux en PEHD ne rouillent pas et ne pourrissent pas, et les qualités stabilisées UV gardent leur couleur pendant des années : un très bon choix pour les îles et les plages. Le bois est naturel mais demande un bois certifié, traité et entretenu régulièrement en air salin et humide.</p>
+<h2>Ne pas mélanger les métaux</h2><p>Quand deux métaux différents se touchent en air salin et humide, l’un se corrode plus vite (corrosion galvanique). Utilisez des fixations compatibles ou des rondelles isolantes.</p>
+<h2>Penser au vent</h2><p>Voiles d’ombrage, couvertures de padel et structures hautes doivent être dimensionnées pour le vent de votre site. Donnez la localisation tôt à votre fournisseur pour dimensionner la structure et les fondations. Pour le padel en bord de mer, notre modèle Renforcé avec peinture anticorrosion est conçu pour ces sites.</p>
+<h2>Un entretien simple</h2><ul><li>Rincez les parties métalliques à l’eau douce de temps en temps, surtout après une tempête.</li><li>Contrôlez et resserrez les fixations lors des inspections de routine.</li><li>Retouchez les rayures de peinture avant que la rouille n’apparaisse.</li></ul>
+<div class="note">Dites-nous où se trouve votre projet et nous vous proposerons les matériaux et finitions adaptés. <a href="{CONTACT}">Démarrer votre projet.</a></div>''',
+'''<p>Um parque infantil ou de fitness a poucos metros do mar tem uma vida mais dura do que num parque urbano. O ar salino ataca o metal, os UV desbotam e enfraquecem os plásticos e o vento força tudo o que está de pé. A boa notícia: os materiais certos e alguma manutenção fazem toda a diferença.</p>
+<h2>Aço: galvanizado e depois pintado</h2><p>Para estruturas, peça aço galvanizado por imersão a quente com pintura em pó por cima. O zinco protege o aço e a pintura protege o zinco. Evite aço apenas pintado junto ao mar.</p>
+<h2>Aço inoxidável: a classe certa</h2><p>Nem todo o inox é igual. Em ambiente marinho, a classe AISI 316 resiste muito melhor à corrosão do que a AISI 304, mais comum. É o que mais importa em parafusos, fixações e peças em que se toca.</p>
+<h2>Plásticos e madeira</h2><p>Os painéis em PEAD não enferrujam nem apodrecem, e as versões estabilizadas aos UV mantêm a cor durante anos: uma ótima escolha para ilhas e praias. A madeira é natural, mas exige madeira certificada, tratada e mantida com regularidade em ar salino e húmido.</p>
+<h2>Não misturar metais</h2><p>Quando dois metais diferentes se tocam em ar salino e húmido, um corrói-se mais depressa (corrosão galvânica). Use fixações compatíveis ou anilhas isolantes.</p>
+<h2>Pensar no vento</h2><p>Velas de sombra, coberturas de padel e estruturas altas têm de ser dimensionadas para o vento do local. Indique cedo a localização ao fornecedor para dimensionar a estrutura e as fundações. Para padel junto ao mar, o nosso modelo Reforçado com pintura anticorrosão foi pensado para estes locais.</p>
+<h2>Manutenção simples</h2><ul><li>Passe as peças metálicas por água doce de vez em quando, sobretudo depois de tempestades.</li><li>Verifique e aperte as fixações nas inspeções de rotina.</li><li>Retoque os riscos na pintura antes de a ferrugem aparecer.</li></ul>
+<div class="note">Diga-nos onde fica o seu projeto e sugerimos os materiais e acabamentos certos. <a href="{CONTACT}">Iniciar o seu projeto.</a></div>''')),
+
+dict(slug='hotel-resort-playground-planning', img='ag/blog-resort', date='2026-12-24',
+ cat=X('HOTELS & RESORTS · PLANNING','HÔTELS & RESORTS · PROJET','HOTÉIS & RESORTS · PLANEAMENTO'),
+ title=X('Planning a hotel or resort playground: 7 questions to answer first','Créer une aire de jeux d’hôtel ou de resort : 7 questions à se poser','Planear um parque infantil num hotel ou resort: 7 perguntas a responder primeiro'),
+ lead=X('A good kids’ area is one of the first things families notice. Answer these seven questions before you ask for quotes.','Un bel espace enfants est l’une des premières choses que remarquent les familles. Répondez à ces sept questions avant de demander des devis.','Uma boa área infantil é das primeiras coisas que as famílias notam. Responda a estas sete perguntas antes de pedir orçamentos.'),
+ body=X('''<p>For family guests, the playground is part of the holiday. It keeps children busy, gives parents a break and often ends up in reviews and photos. Here is how we help hotels and resorts plan one.</p>
+<h2>1. Who will use it?</h2><p>Toddlers, young children and older kids need different equipment. Many resorts create two zones, one for under-fives and one for older children, so each group plays safely.</p>
+<h2>2. How much space do you have?</h2><p>Each item needs its own safety zone on top of its footprint. Send us a plan or a few photos with dimensions and we will propose a layout that fits.</p>
+<h2>3. What goes on the ground?</h2><p>Poured rubber (EPDM), rubber tiles, sand or synthetic turf with a shock pad: the choice depends on the look you want, the budget and the fall heights of the equipment.</p>
+<h2>4. Will it be in the sun?</h2><p>In hot climates, slides and decks get very hot. Plan shade from the start with sails or nets, or place the area near existing trees.</p>
+<h2>5. Classic or themed?</h2><p>A pirate ship, a castle or a jungle theme can become a landmark of your resort. Classic multi-play structures cost less and fit any style.</p>
+<h2>6. Who will maintain it?</h2><p>European standards call for regular inspections. Agree early who checks the area and keeps the log, especially near the sea where salt speeds up wear.</p>
+<h2>7. When do you need it?</h2><p>Allow time for design, production and shipping, and plan the works around your low season so guests are not disturbed.</p>
+<div class="note">Send us your plan, a few photos and your opening date, and we will come back with a first proposal. <a href="{CONTACT}">Start your project.</a></div>''',
+'''<p>Pour les familles, l’aire de jeux fait partie des vacances. Elle occupe les enfants, offre une pause aux parents et se retrouve souvent dans les avis et les photos. Voici comment nous aidons les hôtels et resorts à la concevoir.</p>
+<h2>1. Qui va l’utiliser ?</h2><p>Les tout-petits, les jeunes enfants et les plus grands ont besoin d’équipements différents. Beaucoup de resorts créent deux zones, une pour les moins de cinq ans et une pour les plus grands, afin que chacun joue en sécurité.</p>
+<h2>2. De quel espace disposez-vous ?</h2><p>Chaque équipement a besoin de sa zone de sécurité en plus de son emprise. Envoyez-nous un plan ou quelques photos avec les dimensions et nous proposerons une implantation adaptée.</p>
+<h2>3. Quel sol ?</h2><p>Caoutchouc coulé (EPDM), dalles, sable ou gazon synthétique avec sous-couche : le choix dépend du rendu souhaité, du budget et des hauteurs de chute des équipements.</p>
+<h2>4. Sera-t-elle au soleil ?</h2><p>Sous les climats chauds, toboggans et plateformes chauffent beaucoup. Prévoyez l’ombre dès le départ avec des voiles ou des filets, ou placez l’aire près des arbres existants.</p>
+<h2>5. Classique ou thématique ?</h2><p>Un bateau pirate, un château ou une jungle peuvent devenir un emblème de votre resort. Les structures multi-jeux classiques coûtent moins cher et s’adaptent à tous les styles.</p>
+<h2>6. Qui va l’entretenir ?</h2><p>Les normes européennes demandent des inspections régulières. Décidez tôt qui contrôle l’aire et tient le registre, surtout en bord de mer où le sel accélère l’usure.</p>
+<h2>7. Pour quand ?</h2><p>Prévoyez le temps de conception, de fabrication et de transport, et planifiez les travaux en basse saison pour ne pas gêner les clients.</p>
+<div class="note">Envoyez-nous votre plan, quelques photos et votre date d’ouverture : nous reviendrons vers vous avec une première proposition. <a href="{CONTACT}">Démarrer votre projet.</a></div>''',
+'''<p>Para as famílias, o parque infantil faz parte das férias. Mantém as crianças ocupadas, dá uma pausa aos pais e acaba muitas vezes nas avaliações e nas fotos. Eis como ajudamos hotéis e resorts a planeá-lo.</p>
+<h2>1. Quem o vai usar?</h2><p>Bebés, crianças pequenas e crianças mais velhas precisam de equipamentos diferentes. Muitos resorts criam duas zonas, uma para menores de cinco anos e outra para os mais velhos, para que cada grupo brinque em segurança.</p>
+<h2>2. Quanto espaço tem?</h2><p>Cada equipamento precisa da sua zona de segurança, além da área que ocupa. Envie-nos uma planta ou algumas fotos com medidas e propomos uma implantação à medida.</p>
+<h2>3. Que piso?</h2><p>Borracha contínua (EPDM), placas de borracha, areia ou relva sintética com base amortecedora: a escolha depende do aspeto pretendido, do orçamento e das alturas de queda dos equipamentos.</p>
+<h2>4. Vai estar ao sol?</h2><p>Em climas quentes, escorregas e plataformas aquecem muito. Planeie a sombra desde o início com velas ou redes, ou coloque a área perto de árvores existentes.</p>
+<h2>5. Clássico ou temático?</h2><p>Um barco pirata, um castelo ou uma selva podem tornar-se uma imagem de marca do resort. As estruturas multijogo clássicas custam menos e combinam com qualquer estilo.</p>
+<h2>6. Quem faz a manutenção?</h2><p>As normas europeias exigem inspeções regulares. Defina cedo quem verifica a área e mantém o registo, sobretudo junto ao mar, onde o sal acelera o desgaste.</p>
+<h2>7. Para quando?</h2><p>Conte com o tempo de projeto, produção e transporte e planeie a obra na época baixa para não incomodar os hóspedes.</p>
+<div class="note">Envie-nos a planta, algumas fotos e a data de abertura e voltamos com uma primeira proposta. <a href="{CONTACT}">Iniciar o seu projeto.</a></div>''')),
+]
+
+def page_post(a):
+    slug = 'blog/' + a['slug']
+    s = header(slug, 'blog')
+    body = L(a['body']).replace('{CONTACT}', url('contact'))
+    s += f'<div class="wrap"><div class="crumb"><a href="{url("")}">{L(C["home"])}</a> / <a href="{url("blog")}">{L(C["blog"])}</a></div><article class="art" style="padding-top:32px"><span style="font-size:13px;font-weight:700;color:var(--ac);letter-spacing:.1em">{L(a["cat"])}</span><h1 style="margin:12px 0 18px;font-size:clamp(34px,4.5vw,54px)">{L(a["title"])}</h1><p class="muted" style="font-size:20px">{L(a["lead"])}</p>{img(a["img"], L(a["title"]), lazy=False)}<div style="height:28px"></div>{body}</article></div>'
+    s += cta()
+    return (f'{L(a["title"])} | Permanent Summer Spaces', L(a['lead'])[:158], s, None)
+
+
 def page_blog():
     s = header('blog', 'blog')
     s += f'<div class="wrap" style="padding-top:40px"><div class="head"><div class="t"><span class="pill">{L(C["blog"])}</span><h1>{L(X("Guides & insights","Guides & conseils","Guias & conselhos"))}</h1><p class="muted" style="font-size:19px">{L(X("Practical advice for hotels, clubs, developers and architects planning outdoor spaces.","Conseils pratiques pour hôtels, clubs, promoteurs et architectes qui aménagent des espaces extérieurs.","Conselhos práticos para hotéis, clubes, promotores e arquitetos que planeiam espaços exteriores."))}</p></div></div>'
     s += f'<a class="feat" href="{url("blog/" + ART["slug"])}" style="text-decoration:none;color:var(--tx)">{img(ART["img"], L(ART["title"]), lazy=False)}<div class="b"><span class="w" style="font-size:13px;font-weight:700;color:var(--ac);letter-spacing:.1em">{L(ART["cat"])}</span><h2 style="font-size:36px">{L(ART["title"])}</h2><p class="muted">{L(ART["lead"])}</p><span style="font-weight:700;color:var(--ac)">{L(X("Read the guide →","Lire le guide →","Ler o guia →"))}</span></div></a>'
-    nxt = [X('EN 1176 explained: what makes a playground certified','EN 1176 expliquée : ce qui rend une aire de jeux certifiée','EN 1176 explicada: o que torna um parque certificado'), X('Outdoor equipment by the sea: choosing materials that last','Équipements en bord de mer : choisir des matériaux durables','Equipamentos junto ao mar: escolher materiais que duram'), X('How many pallets fit in a 40-foot container?','Combien de palettes dans un conteneur 40 pieds ?','Quantas paletes cabem num contentor de 40 pés?')]
-    s += f'<section class="sec" style="padding-top:56px"><h2 style="font-size:24px;margin-bottom:16px">{L(X("Coming soon","Bientôt","Em breve"))}</h2><div class="g3">' + ''.join(f'<div class="card" style="padding:24px"><h3>{L(t)}</h3></div>' for t in nxt) + '</div></section></div>'
+    s += '<section class="sec" style="padding-top:56px"><div class="posts">' + ''.join(f'<a class="post" href="{url("blog/" + a["slug"])}">{img(a["img"], L(a["title"]))}<span class="w">{L(a["cat"])}</span><h3>{L(a["title"])}</h3><p class="muted">{L(a["lead"])}</p></a>' for a in POSTS) + '</div></section>'
     s += cta()
     return (L(X('Blog — guides for outdoor projects | Permanent Summer Spaces','Blog — guides pour vos projets extérieurs | Permanent Summer Spaces','Blog — guias para projetos exteriores | Permanent Summer Spaces')), L(X('Guides on padel court costs, playground standards and outdoor equipment for hotels, clubs and developers.','Guides sur le coût d’un terrain de padel, les normes des aires de jeux et les équipements extérieurs.','Guias sobre custos de campos de padel, normas de parques infantis e equipamentos exteriores.')), s, None)
 
@@ -467,7 +576,7 @@ def page_article():
 def page_about():
     s = header('about', 'about')
     s += f'''<div class="wrap" style="padding-top:40px"><div class="phero" style="padding-top:0"><div class="txt"><span class="pill">{L(C['about'])}</span><h1>{L(X('European quality, delivered where you build.','La qualité européenne, livrée là où vous construisez.','Qualidade europeia, entregue onde constrói.'))}</h1>
-<p>{L(X('Permanent Summer Spaces is the outdoor equipment division of Permanent Summer Lda, a Portuguese company based in Altura, Algarve. We work with established manufacturers in Spain, Portugal, France, Italy and Germany to supply certified equipment to hotels, clubs, developers and public bodies in Europe, Mauritius and the Indian Ocean.','Permanent Summer Spaces est la division équipements extérieurs de Permanent Summer Lda, société portugaise basée à Altura, en Algarve. Nous travaillons avec des fabricants reconnus en Espagne, au Portugal, en France, en Italie et en Allemagne pour fournir des équipements certifiés aux hôtels, clubs, promoteurs et collectivités en Europe, à Maurice et dans l’océan Indien.','A Permanent Summer Spaces é a divisão de equipamentos exteriores da Permanent Summer Lda, empresa portuguesa sediada em Altura, no Algarve. Trabalhamos com fabricantes reconhecidos em Espanha, Portugal, França, Itália e Alemanha para fornecer equipamentos certificados a hotéis, clubes, promotores e entidades públicas na Europa, na Maurícia e no Oceano Índico.'))}</p></div>{f'<img {rimg("u/promenade-deck")} sizes="(max-width:1100px) 100vw, 50vw" alt="Seaside promenade with benches" width="2000" height="1333">'}</div></div>'''
+<p>{L(X('Permanent Summer Spaces is the outdoor equipment division of Permanent Summer Lda, a Portuguese company based in Altura, Algarve. We work with established manufacturers in Spain, Portugal, France, Italy and Germany to supply certified equipment to hotels, clubs, developers and public bodies in Europe, Mauritius and the Indian Ocean.','Permanent Summer Spaces est la division équipements extérieurs de Permanent Summer Lda, société portugaise basée à Altura, en Algarve. Nous travaillons avec des fabricants reconnus en Espagne, au Portugal, en France, en Italie et en Allemagne pour fournir des équipements certifiés aux hôtels, clubs, promoteurs et collectivités en Europe, à Maurice et dans l’océan Indien.','A Permanent Summer Spaces é a divisão de equipamentos exteriores da Permanent Summer Lda, empresa portuguesa sediada em Altura, no Algarve. Trabalhamos com fabricantes reconhecidos em Espanha, Portugal, França, Itália e Alemanha para fornecer equipamentos certificados a hotéis, clubes, promotores e entidades públicas na Europa, na Maurícia e no Oceano Índico.'))}</p></div>{img('ag/about-veleta','Playground with mountains in the background', lazy=False)}</div></div>'''
     vals = [(X('One contact, end to end','Un seul interlocuteur','Um contacto do início ao fim'), X('Specification, production follow-up, export logistics and installation, in English, French and Portuguese.','Spécification, suivi de fabrication, logistique export et installation, en anglais, français et portugais.','Especificação, acompanhamento da produção, logística de exportação e instalação, em inglês, francês e português.')),
             (X('Manufacturers we know','Des fabricants que nous connaissons','Fabricantes que conhecemos'), X('We only work with certified European factories whose products we have specified and installed.','Nous travaillons uniquement avec des usines européennes certifiées dont nous connaissons les produits.','Trabalhamos só com fábricas europeias certificadas cujos produtos conhecemos.')),
             (X('Islands and coasts','Îles et littoral','Ilhas e litoral'), X('Experience with shipping, customs and installation in Mauritius and coastal sites.','Expérience du transport, de la douane et de l’installation à Maurice et en bord de mer.','Experiência em transporte, alfândega e instalação na Maurícia e em zonas costeiras.')),
@@ -533,7 +642,7 @@ def write(slug, fn):
     open(path, 'w').write(out)
     return url(slug)
 
-PAGES = [('', page_home)] + [(p['slug'], (lambda p=p: page_product(p))) for p in PRODUCTS] + [('projects', page_projects), ('blog', page_blog), ('blog/' + ART['slug'], page_article), ('about', page_about), ('contact', page_contact)]
+PAGES = [('', page_home)] + [(p['slug'], (lambda p=p: page_product(p))) for p in PRODUCTS] + [('projects', page_projects), ('blog', page_blog), ('blog/' + ART['slug'], page_article)] + [('blog/' + a['slug'], (lambda a=a: page_post(a))) for a in POSTS] + [ ('about', page_about), ('contact', page_contact)]
 urls = []
 for lg in LANGS:
     lang = lg
