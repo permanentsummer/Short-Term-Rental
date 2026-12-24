@@ -419,7 +419,7 @@ def dialogs():
 
 def page_projects():
     s = header('projects', 'projects')
-    s += f'<div class="wrap" style="padding-top:40px"><div class="head"><div class="t"><span class="pill">{L(C["projects"])}</span><h1>{L(X("Trusted by <span class=\"hl\">public and private</span> clients","La confiance de clients <span class=\"hl\">publics et privés</span>","A confiança de clientes <span class=\"hl\">públicos e privados</span>"))}</h1></div><p class="muted">{L(X("Schools, developers, public bodies and clubs across Mauritius. Click a logo to see the project.","Écoles, promoteurs, organismes publics et clubs à Maurice. Cliquez sur un logo pour voir le projet.","Escolas, promotores, entidades públicas e clubes na Maurícia. Clique num logótipo para ver o projeto."))}</p></div>{clients(False)}</div>'
+    s += f'<div class="wrap" style="padding-top:40px"><div class="head"><div class="t"><span class="pill">{L(C["projects"])}</span><h1>{L(X("Trusted by public and private clients","La confiance de clients publics et privés","A confiança de clientes públicos e privados"))}</h1></div><p class="muted">{L(X("Schools, developers, public bodies and clubs across Mauritius. Click a logo to see the project.","Écoles, promoteurs, organismes publics et clubs à Maurice. Cliquez sur un logo pour voir le projet.","Escolas, promotores, entidades públicas e clubes na Maurícia. Clique num logótipo para ver o projeto."))}</p></div>{clients(False)}</div>'
     for p in PROJ:
         if not p['n']: continue
         lg = f'<img src="{IMG}client-{p["logo"]}.png" alt="" class="pj-logo">' if p['logo'] else ''
