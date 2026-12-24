@@ -40,7 +40,7 @@ Rule: playgrounds, sport/fitness, senior equipment and urban furniture use Agapi
 | ag/fit-palms | home hero slide 3 | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/calistenia/aparatos-de-street-workout-12.jpg |
 | ag/fit-calis | fitness hero | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/calistenia/conjunto-calistenia-bajo-normativa-en16630-01.jpg |
 | ag/fit-calis2 | fitness gallery | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/calistenia/parques-de-calistenia-freestyle-15.jpg |
-| ag/fit-calis3 | fitness gallery | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/calistenia/fabricante-parques-calistenia-17.jpg |
+| ag/fit-calis3 | blog cover: outdoor equipment by the sea | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/calistenia/fabricante-parques-calistenia-17.jpg |
 | ag/fit-gym | fitness gallery | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/gimnasio-carga-variable/gimnasio-carga-variable-02.jpg |
 | ag/fit-gym2 | fitness gallery | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/gimnasio-carga-variable/gimnasio-carga-variable-00.jpg |
 | ag/fit-senior | fitness gallery | https://www.industriasagapito.com/wp-content/uploads/XGYM.jpg |
@@ -54,7 +54,7 @@ Rule: playgrounds, sport/fitness, senior equipment and urban furniture use Agapi
 | ag/urb-nature | urban furniture gallery | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/reciclado/banco-plastico-reciclado.jpg |
 | ag/about-veleta | about page | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/veleta/parque-publico-de-acceso-libre-exterior-01.jpg |
 | ag/blog-surfacing | blog article cover (blog index card + article) | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/suelos-para-parques-infantiles/suelo-para-parques-infnatiles.jpg |
-| ag/blog-seaside | blog article cover (blog index card + article) | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/tematicos-tm/multijuego-tematica-medieval-torre-gigante.jpg |
+| ag/blog-seaside | not used (overcast sky) | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/tematicos-tm/multijuego-tematica-medieval-torre-gigante.jpg |
 | ag/blog-resort | blog article cover (blog index card + article) | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/sombras-textiles/tn_1800/toldo-vela-tensado-para-sombreo.jpg |
 
 Playgrounds page hero: own project photo proj/cascavelle-1 (hidden from the projects page grid, still in its pop-up).

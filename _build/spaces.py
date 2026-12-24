@@ -459,7 +459,7 @@ dict(slug='eu-playground-safety-standards', img='ag/blog-surfacing', date='2026-
 <h2>Inspeções depois da abertura</h2><p>A EN 1176-7 recomenda três níveis: uma verificação visual de rotina (diária a semanal em locais movimentados), uma inspeção operacional a cada um a três meses e uma inspeção principal anual por um inspetor qualificado. Mantenha um registo escrito: é a primeira coisa que a seguradora vai pedir.</p>
 <div class="note">Fornecemos equipamentos certificados pela EN 1176 e pisos testados pela EN 1177, com certificados e fichas técnicas em cada encomenda. <a href="{CONTACT}">Peça-nos os documentos para o seu projeto.</a></div>''')),
 
-dict(slug='outdoor-equipment-by-the-sea', img='ag/blog-seaside', date='2026-12-24',
+dict(slug='outdoor-equipment-by-the-sea', img='ag/fit-calis3', date='2026-12-24',
  cat=X('MATERIALS · COASTAL SITES','MATÉRIAUX · SITES CÔTIERS','MATERIAIS · LOCAIS COSTEIROS'),
  title=X('Outdoor equipment by the sea: choosing materials that last','Équipements extérieurs en bord de mer : choisir des matériaux qui durent','Equipamentos exteriores junto ao mar: escolher materiais que duram'),
  lead=X('Salt, sun and wind age outdoor equipment fast. Here is what to specify for beachfront hotels, promenades and island projects.','Le sel, le soleil et le vent vieillissent vite les équipements. Voici quoi prescrire pour les hôtels en front de mer, les promenades et les projets insulaires.','O sal, o sol e o vento envelhecem depressa os equipamentos. Eis o que especificar para hotéis à beira-mar, passeios marítimos e projetos em ilhas.'),
