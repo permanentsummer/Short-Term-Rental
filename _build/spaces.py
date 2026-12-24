@@ -252,7 +252,7 @@ def page_home():
 <p>{L(X('Playgrounds, padel courts, outdoor fitness and urban furniture for hotels, municipalities, schools and developers.','Aires de jeux, terrains de padel, fitness extérieur et mobilier urbain pour hôtels, collectivités, écoles et promoteurs.','Parques infantis, campos de padel, fitness exterior e mobiliário urbano para hotéis, municípios, escolas e promotores.'))}</p>
 <div class="ctas"><a class="btn" href="{url('contact')}">{L(C['cta_b'])}</a><a class="btn glass" href="{CAL}" target="_blank" rel="noopener">{L(C['call'])}</a></div></div>
 <div class="ctl"><span class="hs-cap" aria-live="polite">{esc(L(slides[0][2]))}</span><div class="bars">{bars}</div></div></div></section>
-<section class="strip"><div class="wrap"><p>{L(X('Supplying projects in the Indian Ocean, Africa and Europe','Nous équipons des projets dans l’océan Indien, en Afrique et en Europe','Fornecemos projetos no Oceano Índico, em África e na Europa'))}</p>{clients(False)}</div></section>
+<section class="strip"><div class="wrap"><p>{L(X('Supplying projects in the Indian Ocean, Africa and Europe','Nous équipons des projets dans l’océan Indien, en Afrique et en Europe','Fornecemos projetos no Oceano Índico, em África e na Europa'))}</p>{clients(False, marquee=True)}</div></section>
 <section id="products" class="sec"><div class="wrap">
 <div class="head rv"><h2>{L(X('One supplier for the <span class="hl soft">whole</span> outdoor space.','Un seul fournisseur pour <span class="hl soft">tout</span> l’espace extérieur.','Um só fornecedor para <span class="hl soft">todo</span> o espaço exterior.'))}</h2>
 <p class="muted lead">{L(X('Equipment made in Europe, specified for your site and shipped to it. Supply only, or with supervised installation.','Des équipements fabriqués en Europe, adaptés à votre site et livrés jusqu’à lui. Fourniture seule ou avec installation supervisée.','Equipamentos fabricados na Europa, especificados para o seu local e enviados até lá. Só fornecimento, ou com instalação supervisionada.'))}</p></div>
@@ -373,14 +373,21 @@ PROJ = [
 ]
 PIMG = '/assets/spaces/img/proj/'
 
-def clients(title=True):
+def clients(title=True, marquee=False):
     s = '<div class="clients">'
     if title: s += f'<span>{L(X("Trusted by","Ils nous font confiance","Confiam em nós"))}</span>'
-    s += '<div class="cl">'
-    for p in PROJ:
-        if not p['logo']: continue
-        s += f'<a href="{url("projects")}#{p["slug"]}" data-proj="{p["slug"]}" title="{esc(L(p["name"]))}"><img src="{IMG}client-{p["logo"]}.png" alt="{esc(L(p["name"]))}" loading="lazy"></a>'
-    return s + '</div></div>' + dialogs()
+    def row(copy=False):
+        r = '<div class="cl"' + (' aria-hidden="true"' if copy else '') + '>'
+        for p in PROJ:
+            if not p['logo']: continue
+            r += f'<a href="{url("projects")}#{p["slug"]}" data-proj="{p["slug"]}" title="{esc(L(p["name"]))}"' + (' tabindex="-1"' if copy else '') + f'><img src="{IMG}client-{p["logo"]}.png" alt="{"" if copy else esc(L(p["name"]))}" loading="lazy"></a>'
+        return r + '</div>'
+    if marquee:
+        # one line that slides; the second copy makes the loop seamless and is hidden from screen readers
+        s += f'<div class="marq"><div class="track">{row()}{row(True)}</div></div>'
+    else:
+        s += row()
+    return s + '</div>' + dialogs()
 
 def dialogs():
     out = ''

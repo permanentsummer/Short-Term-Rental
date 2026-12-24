@@ -364,3 +364,14 @@ a.pc:hover{color:#fff;transform:translateY(-6px);box-shadow:0 24px 48px -24px rg
 @media (max-width:1100px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.more2{grid-template-columns:1fr}}
 @media (max-width:720px){.phero{gap:28px}.gal{grid-auto-rows:160px}.facts div+div{border-left:1px solid var(--brd)}}
 @media (prefers-reduced-motion:reduce){#ranges .card,.gal img,.more2 a{transition:none}#ranges .card:hover,.more2 a:hover{transform:none}.gal figure:hover img{transform:none}}
+
+/* client logos: single sliding line */
+.marq{overflow:hidden;width:100%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marq .track{display:flex;width:max-content;animation:marq 38s linear infinite}
+.marq .cl{flex-wrap:nowrap;gap:0 64px;padding-right:64px;justify-content:flex-start}
+.marq .cl img{height:46px;max-width:170px}
+.marq:hover .track,.marq:focus-within .track{animation-play-state:paused}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.strip .clients{min-width:0}
+@media (max-width:720px){.marq .cl{gap:0 40px;padding-right:40px}.marq .cl img{height:36px}.marq .track{animation-duration:28s}}
+@media (prefers-reduced-motion:reduce){.marq{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.marq .track{animation:none}.marq .cl[aria-hidden]{display:none}}
