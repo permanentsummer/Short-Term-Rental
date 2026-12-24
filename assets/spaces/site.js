@@ -106,6 +106,9 @@ if(gf){
   RM.addEventListener&&RM.addEventListener('change',run);document.addEventListener('visibilitychange',run);run();
  }
  // reveal on scroll (content is never hidden without JS or with reduced motion)
+ [].forEach.call(document.querySelectorAll('.secs li,.gal figure,.post,.more2 a,#ranges .card,.facts div,.pj-g img,.why>div,.rg a,.model'),function(x){x.classList.add('rv','sl')});
+ // stagger siblings so rows slide in one after another
+ [].forEach.call(document.querySelectorAll('.rv'),function(x){var p=x.parentNode,k=0,c=p?p.children:[];for(var i=0;i<c.length&&c[i]!==x;i++)if(c[i].classList&&c[i].classList.contains('rv'))k++;x.style.transitionDelay=Math.min(k*90,450)+'ms'});
  var rv=[].slice.call(document.querySelectorAll('.rv'));
  if(rv.length&&'IntersectionObserver' in window&&!RM.matches){
   document.documentElement.classList.add('js');
