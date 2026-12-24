@@ -375,3 +375,13 @@ a.pc:hover{color:#fff;transform:translateY(-6px);box-shadow:0 24px 48px -24px rg
 .strip .clients{min-width:0}
 @media (max-width:720px){.marq .cl{gap:0 40px;padding-right:40px}.marq .cl img{height:36px}.marq .track{animation-duration:28s}}
 @media (prefers-reduced-motion:reduce){.marq{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.marq .track{animation:none}.marq .cl[aria-hidden]{display:none}}
+
+/* blog post cards */
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.post{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--tx)}
+.post img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:18px;transition:transform .5s ease}
+.post:hover img{transform:scale(1.02)}.post:hover h3{color:var(--ac)}
+.post .w{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--ac);margin-top:6px}
+.post h3{font-size:22px;line-height:1.15}.post p{font-size:15px}
+@media (max-width:900px){.posts{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.post img{transition:none}.post:hover img{transform:none}}

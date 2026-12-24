@@ -27,7 +27,7 @@ Rule: playgrounds, sport/fitness, senior equipment and urban furniture use Agapi
 | file | where used | source |
 |---|---|---|
 | ag/play-beach | home hero slide 1 | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/tematicos-tm/multijuego-tematico-mar.jpg |
-| ag/play-ship | playgrounds hero | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/tematicos-tm/barco-pirata-parque-infantil.jpg |
+| ag/play-ship | not used (replaced by own Cascavelle photo) | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/tematicos-tm/barco-pirata-parque-infantil.jpg |
 | ag/play-pirate | home card Playgrounds | https://www.industriasagapito.com/ficheros-agapito/galerias/proyecto/267313/barco-parque-infantil-tematica-piratas-mar-6.jpg |
 | ag/play-pirate2 | playgrounds gallery | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/juegos-tematicos-sea/barco-infantil-singular-parques-infantiles-1.jpg |
 | ag/play-aerial | playgrounds gallery | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/juegos-tematicos-sea/barco-pirata-parques-infantiles-certificado.jpg |
@@ -53,3 +53,8 @@ Rule: playgrounds, sport/fitness, senior equipment and urban furniture use Agapi
 | ag/urb-benches | urban furniture hero | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/reciclado/bancos-de-plastico-reciclado.jpg |
 | ag/urb-nature | urban furniture gallery | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/reciclado/banco-plastico-reciclado.jpg |
 | ag/about-veleta | about page | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/veleta/parque-publico-de-acceso-libre-exterior-01.jpg |
+| ag/blog-surfacing | blog article cover (blog index card + article) | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/suelos-para-parques-infantiles/suelo-para-parques-infnatiles.jpg |
+| ag/blog-seaside | blog article cover (blog index card + article) | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/tematicos-tm/multijuego-tematica-medieval-torre-gigante.jpg |
+| ag/blog-resort | blog article cover (blog index card + article) | https://www.industriasagapito.com/ficheros-agapito/galerias/galeria/sombras-textiles/tn_1800/toldo-vela-tensado-para-sombreo.jpg |
+
+Playgrounds page hero: own project photo proj/cascavelle-1 (hidden from the projects page grid, still in its pop-up).
