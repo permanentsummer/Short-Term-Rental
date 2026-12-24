@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,400&family=Jost:wght@500&display=swap">
-<link rel="stylesheet" href="/assets/spaces/site.css?v=b3306dcb">
+<link rel="stylesheet" href="/assets/spaces/site.css?v=a60aad9b">
 
 </head>
 <body>
@@ -52,8 +52,10 @@
 <label class="fld " for="f_name">Name<input id="f_name" type="text" placeholder="Your name" autocomplete="name"></label><label class="fld " for="f_company">Company<input id="f_company" type="text" placeholder="Hotel, club, firm…" autocomplete="organization"></label>
 <label class="fld " for="f_email">Email<input id="f_email" type="email" placeholder="you@company.com" autocomplete="email"></label><label class="fld " for="f_phone">Phone / WhatsApp<input id="f_phone" type="tel" placeholder="+351 …" autocomplete="tel"></label>
 <label class="fld full" for="f_msg">Anything else? (optional)<textarea id="f_msg" rows="4" placeholder="Site size, quantities, plans you can share…"></textarea></label></div></div>
-<div class="step" data-step="5"><div class="fin"><span class="ok" aria-hidden="true">✓</span><h2>Thank you, almost done.</h2>
-<p class="muted">Your email app has opened with your request. Just press send. No email app? Send it on WhatsApp instead: <a id="waLink" href="https://wa.me/351924477353" style="font-weight:700">WhatsApp →</a></p>
+<div class="step" data-step="5"><div class="fin"><span class="ok" aria-hidden="true">✓</span><h2 id="finH" data-err="One more step to send it">Thank you, your request has been sent.</h2>
+<p class="muted" id="finOk">We reply within 48 hours. Want to talk sooner? Message us on WhatsApp: <a class="waLink" href="https://wa.me/351924477353" style="font-weight:700">WhatsApp →</a></p>
+<p class="muted" id="finErr" hidden>Our form could not send your request right now. Please send it by email or WhatsApp, it is already written for you: <a id="mailLink" href="mailto:spaces@permanentsummer.co" style="font-weight:700">E-mail →</a> · <a class="waLink" href="https://wa.me/351924477353" style="font-weight:700">WhatsApp →</a></p>
+<div aria-hidden="true" style="position:absolute;left:-9999px"><label>Leave empty<input type="checkbox" id="botcheck" tabindex="-1"></label></div>
 <p><b id="sum"></b></p><div class="nx"><i>1</i><span><b>Within 48 hours:</b> a first proposal with product options and indicative prices.</span></div><div class="nx"><i>2</i><span><b>Then:</b> technical sheets, certificates and a layout for your site.</span></div><div class="nx"><i>3</i><span><b>If useful:</b> a short call or WhatsApp to fine-tune the project.</span></div></div></div>
 <p class="err" id="err" role="alert"></p>
 <div class="navb"><button type="button" class="back" id="back">← Back</button><button type="button" class="btn" id="next">→</button></div></div></div></main>
@@ -67,6 +69,6 @@
 <div class="bot"><span>Permanent Summer Lda · NIF 516416804 · Altura, Portugal</span><a href="/">A Permanent Summer company</a></div>
 </div></footer>
 <a class="wa" href="https://wa.me/351924477353" aria-label="Chat with us on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
-<script>window.PS_T={"f_next": "Continue →", "f_send": "Send my request", "e_prod": "Choose at least one product.", "e_proj": "Please choose a timing and a service.", "e_contact": "Please enter your name and a valid email.", "k_who": "Profile", "k_need": "Products", "k_site": "Site", "k_when": "Timing", "k_svc": "Service", "k_budget": "Budget", "k_name": "Name", "k_company": "Company", "k_phone": "Phone"}</script><script src="/assets/spaces/site.js?v=b3306dcb" defer></script>
+<script>window.PS_T={"f_next": "Continue →", "f_send": "Send my request", "e_prod": "Choose at least one product.", "e_proj": "Please choose a timing and a service.", "e_contact": "Please enter your name and a valid email.", "k_who": "Profile", "k_need": "Products", "k_site": "Site", "k_when": "Timing", "k_svc": "Service", "k_budget": "Budget", "k_name": "Name", "k_company": "Company", "k_phone": "Phone"}</script><script src="/assets/spaces/site.js?v=a60aad9b" defer></script>
 </body>
 </html>
