@@ -163,10 +163,10 @@ def head(title, desc, slug, extra=''):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{SITE}{url(slug)}">
 <meta property="og:image" content="{SITE}{IMG}wide.jpg">
-<meta name="theme-color" content="#FBF7F2">
+<meta name="theme-color" content="#F3EDE3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,400&family=Jost:wght@500&display=swap">
 <link rel="stylesheet" href="/assets/spaces/site.css?v={ASSET_V}">
 {extra}
 </head>
@@ -178,7 +178,7 @@ def header(slug, active='', over=False):
     langs = ''.join(f'<a href="{url(slug, lg)}" hreflang="{lg}" lang="{lg}" class="{"on" if lg == lang else ""}">{lg.upper()}</a>' for lg in LANGS)
     on = lambda k: ' class="on"' if active == k else ''
     return f'''<header class="top{' over' if over else ''}"><div class="wrap">
-<a class="logo" href="{url('')}"><i aria-hidden="true"></i><span><b>Permanent Summer</b><small>SPACES</small></span></a>
+<a class="logo" href="{url('')}" aria-label="Permanent Summer Spaces"><span class="nm">Permanent Summer</span><span class="sb">SPACES</span></a>
 <nav class="nav" id="nav" aria-label="Main">
 <details><summary>{L(C['products'])} ▾</summary><div class="dd">{dd}</div></details>
 <a href="{url('padel')}#estimator"{on('est')}>{L(C['estimator'])}</a>
@@ -200,7 +200,7 @@ def footer(js_t=None):
     return f'''</main>
 <footer class="foot"><div class="wrap">
 <div class="cols">
-<div style="max-width:340px"><b style="font-size:20px">Permanent Summer Spaces</b><span>{L(C['foot_tag'])}</span></div>
+<div style="max-width:340px"><a class="logo light" href="{url('')}" aria-label="Permanent Summer Spaces"><span class="nm">Permanent Summer</span><span class="sb">SPACES</span></a><span>{L(C['foot_tag'])}</span></div>
 <div><b>{L(C['products'])}</b>{prods}</div>
 <div><b>{L(C['company'])}</b><a href="{url('projects')}">{L(C['projects'])}</a><a href="{url('blog')}">{L(C['blog'])}</a><a href="{url('about')}">{L(C['about'])}</a><a href="{url('contact')}">{L(C['contact'])}</a></div>
 <div><b>{L(C['contact'])}</b><a href="mailto:spaces@permanentsummer.co">spaces@permanentsummer.co</a><a href="tel:+351924477353">+351 924 477 353</a><a href="https://wa.me/351924477353">WhatsApp</a><span>Altura, Portugal</span></div>
