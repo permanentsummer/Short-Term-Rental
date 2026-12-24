@@ -246,8 +246,8 @@ section[id]{scroll-margin-top:90px}
 @media (max-width:900px){.pj{grid-template-columns:1fr}.pj-t{position:static}.pd-gal{grid-template-columns:1fr 1fr}.pd-gal img:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:16/9}.pd-in{padding:22px}}
 
 /* ===== Stage 1 design system (direction A) ===== */
-.hl{background:var(--ac);color:#fff;padding:0 .12em;border-radius:.14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.hl.soft{background:var(--soft);color:inherit}
+.hl{color:#fff;padding:0 .12em;border-radius:.14em;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(var(--ac),var(--ac)) 0 100%/100% 80% no-repeat}
+.hl.soft{color:inherit;background:linear-gradient(var(--soft),var(--soft)) 0 100%/100% 80% no-repeat}
 .kick{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ac2);margin-bottom:18px}
 .lead{font-size:17px;line-height:1.6;max-width:440px}
 .small{font-size:14px}.small a{color:inherit}
@@ -388,9 +388,17 @@ a.pc:hover{color:#fff;transform:translateY(-6px);box-shadow:0 24px 48px -24px rg
 
 /* ===== Brand: Permanent Summer group lockup (Bodoni Moda + Jost) ===== */
 .logo{display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-decoration:none;color:var(--tx)}
-.logo .nm{font-family:"Bodoni Moda",Georgia,"Times New Roman",serif;font-size:25px;font-weight:400;line-height:1;letter-spacing:-.005em}
+.logo .nm{white-space:nowrap;font-family:"Bodoni Moda",Georgia,"Times New Roman",serif;font-size:25px;font-weight:400;line-height:1;letter-spacing:-.005em}
 .logo .sb{font-family:Jost,Inter,sans-serif;font-size:10px;font-weight:500;letter-spacing:.44em;line-height:1;color:var(--ac)}
 .logo:hover{color:var(--tx)}
 .top.over:not(.solid) .logo .sb{color:#F2B79C}
 .foot .logo{margin-bottom:12px}.foot .logo.light{color:#F3EDE3}.foot .logo.light .sb{color:#E8936C}
 @media (max-width:720px){.logo .nm{font-size:21px}.logo .sb{font-size:9px}}
+
+/* sectors: one clear row */
+.secs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.secs li{background:#fff;border:1px solid var(--brd);border-radius:18px;padding:20px 18px;display:flex;flex-direction:column;gap:6px}
+.secs b{font-family:var(--hf);font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.15}
+.secs span{font-size:13.5px;color:var(--mu);line-height:1.4}
+@media (max-width:1100px){.secs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:600px){.secs{grid-template-columns:repeat(2,minmax(0,1fr))}.secs li{padding:16px 14px}.secs b{font-size:16px}}
