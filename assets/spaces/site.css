@@ -388,7 +388,7 @@ a.pc:hover{color:#fff;transform:translateY(-6px);box-shadow:0 24px 48px -24px rg
 
 /* ===== Brand: Permanent Summer group lockup (Bodoni Moda + Jost) ===== */
 .logo{display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-decoration:none;color:var(--tx)}
-.logo .nm{font-family:"Bodoni Moda",Georgia,"Times New Roman",serif;font-size:25px;font-weight:400;line-height:1;letter-spacing:-.005em}
+.logo .nm{white-space:nowrap;font-family:"Bodoni Moda",Georgia,"Times New Roman",serif;font-size:25px;font-weight:400;line-height:1;letter-spacing:-.005em}
 .logo .sb{font-family:Jost,Inter,sans-serif;font-size:10px;font-weight:500;letter-spacing:.44em;line-height:1;color:var(--ac)}
 .logo:hover{color:var(--tx)}
 .top.over:not(.solid) .logo .sb{color:#F2B79C}
