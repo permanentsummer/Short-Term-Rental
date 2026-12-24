@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,400&family=Jost:wght@500&display=swap">
-<link rel="stylesheet" href="/assets/spaces/site.css?v=b3306dcb">
+<link rel="stylesheet" href="/assets/spaces/site.css?v=a60aad9b">
 
 </head>
 <body>
@@ -52,8 +52,10 @@
 <label class="fld " for="f_name">Nom<input id="f_name" type="text" placeholder="Votre nom" autocomplete="name"></label><label class="fld " for="f_company">Société<input id="f_company" type="text" placeholder="Hôtel, club, entreprise…" autocomplete="organization"></label>
 <label class="fld " for="f_email">E-mail<input id="f_email" type="email" placeholder="vous@societe.com" autocomplete="email"></label><label class="fld " for="f_phone">Téléphone / WhatsApp<input id="f_phone" type="tel" placeholder="+33 …" autocomplete="tel"></label>
 <label class="fld full" for="f_msg">Autre chose ? (facultatif)<textarea id="f_msg" rows="4" placeholder="Surface, quantités, plans…"></textarea></label></div></div>
-<div class="step" data-step="5"><div class="fin"><span class="ok" aria-hidden="true">✓</span><h2>Merci, c’est presque fini.</h2>
-<p class="muted">Votre messagerie s’est ouverte avec votre demande : il suffit d’envoyer. Pas de messagerie ? Envoyez-la sur WhatsApp : <a id="waLink" href="https://wa.me/351924477353" style="font-weight:700">WhatsApp →</a></p>
+<div class="step" data-step="5"><div class="fin"><span class="ok" aria-hidden="true">✓</span><h2 id="finH" data-err="Encore une étape pour l’envoyer">Merci, votre demande a bien été envoyée.</h2>
+<p class="muted" id="finOk">Nous répondons sous 48 heures. Envie d’en parler plus tôt ? Écrivez-nous sur WhatsApp : <a class="waLink" href="https://wa.me/351924477353" style="font-weight:700">WhatsApp →</a></p>
+<p class="muted" id="finErr" hidden>Notre formulaire n’a pas pu envoyer votre demande. Envoyez-la par e-mail ou WhatsApp, elle est déjà rédigée : <a id="mailLink" href="mailto:spaces@permanentsummer.co" style="font-weight:700">E-mail →</a> · <a class="waLink" href="https://wa.me/351924477353" style="font-weight:700">WhatsApp →</a></p>
+<div aria-hidden="true" style="position:absolute;left:-9999px"><label>Leave empty<input type="checkbox" id="botcheck" tabindex="-1"></label></div>
 <p><b id="sum"></b></p><div class="nx"><i>1</i><span><b>Sous 48 heures :</b> une première proposition avec options produits et prix indicatifs.</span></div><div class="nx"><i>2</i><span><b>Ensuite :</b> fiches techniques, certificats et implantation pour votre site.</span></div><div class="nx"><i>3</i><span><b>Si besoin :</b> un court appel ou WhatsApp pour affiner le projet.</span></div></div></div>
 <p class="err" id="err" role="alert"></p>
 <div class="navb"><button type="button" class="back" id="back">← Retour</button><button type="button" class="btn" id="next">→</button></div></div></div></main>
@@ -67,6 +69,6 @@
 <div class="bot"><span>Permanent Summer Lda · NIF 516416804 · Altura, Portugal</span><a href="/">Une société Permanent Summer</a></div>
 </div></footer>
 <a class="wa" href="https://wa.me/351924477353" aria-label="Discuter sur WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
-<script>window.PS_T={"f_next": "Continuer →", "f_send": "Envoyer ma demande", "e_prod": "Choisissez au moins un produit.", "e_proj": "Choisissez un délai et un service.", "e_contact": "Indiquez votre nom et un e-mail valide.", "k_who": "Profil", "k_need": "Produits", "k_site": "Site", "k_when": "Délai", "k_svc": "Service", "k_budget": "Budget", "k_name": "Nom", "k_company": "Société", "k_phone": "Téléphone"}</script><script src="/assets/spaces/site.js?v=b3306dcb" defer></script>
+<script>window.PS_T={"f_next": "Continuer →", "f_send": "Envoyer ma demande", "e_prod": "Choisissez au moins un produit.", "e_proj": "Choisissez un délai et un service.", "e_contact": "Indiquez votre nom et un e-mail valide.", "k_who": "Profil", "k_need": "Produits", "k_site": "Site", "k_when": "Délai", "k_svc": "Service", "k_budget": "Budget", "k_name": "Nom", "k_company": "Société", "k_phone": "Téléphone"}</script><script src="/assets/spaces/site.js?v=a60aad9b" defer></script>
 </body>
 </html>

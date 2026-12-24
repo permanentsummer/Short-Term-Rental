@@ -40,6 +40,7 @@ if(est){
 
 /* ---------- guided contact form ---------- */
 var gf=$('#gf');
+var push=function(e){try{(window.dataLayer=window.dataLayer||[]).push({event:e})}catch(x){}};
 if(gf){
  var S={step:1,who:'',prods:[],when:'',svc:'',budget:''};
  var steps=$$('.step',gf),li=$$('.steps li'),bar=$('.bar i',gf),next=$('#next'),back=$('#back'),err=$('#err');
@@ -53,7 +54,7 @@ if(gf){
   err.textContent='';
   var h=$('.step.on h2',gf); if(h&&S.started){h.setAttribute('tabindex','-1');h.focus()}
  }
- $$('[data-who]',gf).forEach(function(bt){bt.onclick=function(){S.who=bt.dataset.who;$$('[data-who]',gf).forEach(function(x){x.setAttribute('aria-pressed',x===bt)});S.step=2;S.started=1;show()}});
+ $$('[data-who]',gf).forEach(function(bt){bt.onclick=function(){S.who=bt.dataset.who;if(!S.started)push('spaces_form_start');$$('[data-who]',gf).forEach(function(x){x.setAttribute('aria-pressed',x===bt)});S.step=2;S.started=1;show()}});
  $$('[data-prod]',gf).forEach(function(bt){bt.onclick=function(){var v=bt.dataset.prod,i=S.prods.indexOf(v);if(i>-1)S.prods.splice(i,1);else S.prods.push(v);bt.setAttribute('aria-pressed',i<0);bt.querySelector('i').textContent=i<0?'✓':''}});
  $$('[data-k]',gf).forEach(function(bt){bt.onclick=function(){var k=bt.dataset.k;S[k]=bt.dataset.v;$$('[data-k='+k+']',gf).forEach(function(x){x.setAttribute('aria-pressed',x===bt)})}});
  back.onclick=function(){S.step--;show()};
@@ -66,8 +67,21 @@ if(gf){
    var lines=[T.k_who+': '+S.who,T.k_need+': '+S.prods.join(', '),T.k_site+': '+f('f_site'),T.k_when+': '+S.when,T.k_svc+': '+S.svc,T.k_budget+': '+(S.budget||'-'),'',T.k_name+': '+f('f_name'),T.k_company+': '+f('f_company'),'Email: '+f('f_email'),T.k_phone+': '+f('f_phone'),'',f('f_msg')];
    var body=lines.join('\n');
    $('#sum').textContent=[S.who,S.prods.join(', '),S.when,S.svc].join(' · ');
-   $('#waLink').href='https://wa.me/351924477353?text='+encodeURIComponent(body);
-   location.href='mailto:spaces@permanentsummer.co?subject='+encodeURIComponent('Project request — '+(f('f_company')||f('f_name')))+'&body='+encodeURIComponent(body);
+   var subj='[SPACES] Project request — '+(f('f_company')||f('f_name'));
+   $$('.waLink').forEach(function(x){x.href='https://wa.me/351924477353?text='+encodeURIComponent(body)});
+   $('#mailLink').href='mailto:spaces@permanentsummer.co?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+   var done=function(ok){$('#finOk').hidden=!ok;$('#finErr').hidden=ok;if(!ok)$('#finH').textContent=$('#finH').dataset.err;push(ok?'spaces_form_sent':'spaces_form_error');S.step=5;show()};
+   if($('#botcheck').checked){done(true);return}
+   next.disabled=true;next.textContent='…';
+   var data={access_key:'66b20495-677d-478a-85e0-2f5f12e4d95f',subject:subj,from_name:'Permanent Summer SPACES website',replyto:f('f_email'),
+    'Form':'SPACES quote request',"Client type":S.who,'Products':S.prods.join(', '),'Site':f('f_site'),'Timing':S.when,'Service':S.svc,'Budget':S.budget||'-',
+    'Name':f('f_name'),'Company':f('f_company'),'Email':f('f_email'),'Phone':f('f_phone'),'Message':f('f_msg'),'Language':document.documentElement.lang,'Page':location.href};
+   var ctl=window.AbortController?new AbortController():null;var to=setTimeout(function(){ctl&&ctl.abort()},15000);
+   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data),signal:ctl?ctl.signal:undefined})
+    .then(function(r){return r.json()}).then(function(j){clearTimeout(to);done(!!(j&&j.success))})
+    .catch(function(){clearTimeout(to);done(false)})
+    .then(function(){next.disabled=false});
+   return;
   }
   S.step++;show();
  };
