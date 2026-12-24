@@ -89,7 +89,7 @@ PRODUCTS = [
           (X('Parkour & OCR','Parkour & OCR','Parkour & OCR'),X('Obstacle and ninja circuits for teens and adults.','Parcours d’obstacles et ninja pour ados et adultes.','Circuitos de obstáculos e ninja para jovens e adultos.')),
           (X('Fitness trails','Parcours santé','Circuitos de manutenção'),X('Stations along a path, park or resort.','Stations le long d’un chemin, d’un parc ou d’un resort.','Estações ao longo de um percurso, parque ou resort.')),
           (X('Multisport courts','Terrains multisports','Campos polidesportivos'),X('Anti-vandal courts for football and basketball.','Terrains antivandales pour football et basket.','Campos antivandalismo para futebol e basquetebol.'))],
-  chips=['EN 16630','EN 16899','ISO 9001'], gal=['ag/fit-calis2','ag/fit-senior','ag/fit-gym','ag/fit-court','ag/fit-court3'], logo='agapito',
+  chips=['EN 16630','EN 16899','ISO 9001'], gal=['ag/fit-senior-park','ag/fit-calis2','ag/fit-gym','ag/fit-court','ag/fit-court3'], rng=[('ag/fit-r-elliptical',X('Elliptical','Elliptique','Elíptica')),('ag/fit-r-bike',X('Exercise bike','Vélo','Bicicleta')),('ag/fit-r-seated',X('Seated station','Poste assis','Posto sentado')),('ag/fit-r-press',X('Seated press','Presse assise','Prensa sentada')),('ag/fit-r-wheel',X('Shoulder wheels','Roues d’épaules','Rodas de ombros')),('ag/fit-r-twist',X('Twister','Twister','Twister'))], rng_t=X('Senior & adult park equipment','Équipements pour parcs seniors et adultes','Equipamentos para parques séniores e adultos'), logo='agapito',
   faq=[(X('Can hotel guests use it without a coach?','Les clients d’un hôtel peuvent-ils l’utiliser sans coach ?','Os hóspedes podem usar sem treinador?'),X('Yes. Each station has an instruction panel and QR codes with exercise videos.','Oui. Chaque appareil a un panneau d’instructions et des QR codes avec vidéos d’exercices.','Sim. Cada aparelho tem painel de instruções e códigos QR com vídeos de exercícios.')),
        (X('What surface goes underneath?','Quel sol installer dessous ?','Que piso se coloca por baixo?'),X('EPDM rubber or turf on a shock pad, depending on the equipment and fall height.','Sol EPDM ou gazon sur sous-couche, selon l’équipement et la hauteur de chute.','Piso EPDM ou relva sobre base amortecedora, conforme o equipamento e a altura de queda.'))]),
  dict(slug='urban-furniture', img='ag/urb-benches', name=X('Urban furniture', 'Mobilier urbain', 'Mobiliário urbano'),
@@ -105,8 +105,8 @@ PRODUCTS = [
           (X('Bike racks','Range-vélos','Suportes de bicicletas'),X('For bikes and scooters.','Pour vélos et trottinettes.','Para bicicletas e trotinetas.')),
           (X('Bollards','Bornes','Pilaretes'),X('Fixed and removable.','Fixes et amovibles.','Fixos e amovíveis.')),
           (X('Drinking fountains','Fontaines à boire','Bebedouros'),X('Accessible models for parks.','Modèles accessibles pour parcs.','Modelos acessíveis para parques.'))],
-  chips=['ISO 9001','ISO 14001'], gal=['ag/urb-nature'], logo='agapito', faq=[]),
- dict(slug='shade', img='shade', name=X('Shade sails & nets', 'Voiles & filets d’ombrage', 'Velas & redes de sombra'),
+  chips=['ISO 9001','ISO 14001'], gal=['ag/urb-planter-bench','ag/urb-nature'], rng=[('ag/urb-r-bench',X('Benches','Bancs','Bancos')),('ag/urb-r-chair',X('Chairs','Chaises','Cadeiras')),('ag/urb-r-lounger',X('Loungers','Transats','Espreguiçadeiras')),('ag/urb-r-table',X('Picnic tables','Tables de pique-nique','Mesas de piquenique')),('ag/urb-r-table2',X('Game tables','Tables de jeux','Mesas de jogo')),('ag/urb-r-bin',X('Litter bins','Corbeilles','Papeleiras')),('ag/urb-r-bike',X('Bike racks','Range-vélos','Suportes para bicicletas')),('ag/urb-r-bollard',X('Bollards','Bornes','Pilaretes')),('ag/urb-r-planter',X('Planters','Jardinières','Floreiras')),('ag/urb-r-fountain',X('Drinking fountains','Fontaines à boire','Bebedouros'))], rng_t=X('The range','La gamme','A gama'), logo='agapito', faq=[]),
+ dict(slug='shade', img='ag/shade-hero', name=X('Shade sails & nets', 'Voiles & filets d’ombrage', 'Velas & redes de sombra'),
   short=X('UV protection for play areas, terraces and car parks.', 'Protection UV pour aires de jeux, terrasses et parkings.', 'Proteção UV para parques infantis, esplanadas e estacionamentos.'),
   h1=X('Shade that keeps play areas cool.', 'De l’ombre pour garder les aires de jeux fraîches.', 'Sombra que mantém os parques frescos.'),
   intro=X('Tensioned textile sails and high-tenacity UV nets over playgrounds, terraces, pools and car parks, engineered for sun, wind and coastal climates.',
@@ -116,8 +116,8 @@ PRODUCTS = [
   ranges=[(X('Tensioned sails','Voiles tendues','Velas tensionadas'),X('Triangular and square sails on steel posts.','Voiles triangulaires et carrées sur mâts acier.','Velas triangulares e quadradas em postes de aço.')),
           (X('UV shade nets','Filets d’ombrage UV','Redes de sombra UV'),X('Knitted HDPE nets for large areas and car parks.','Filets PEHD tricotés pour grandes surfaces et parkings.','Redes PEAD tricotadas para grandes áreas e estacionamentos.')),
           (X('Playground canopies','Toitures d’aires de jeux','Coberturas de parques'),X('Full covers over play and fitness areas.','Couvertures complètes des zones de jeux et fitness.','Coberturas completas de zonas de jogo e fitness.'))],
-  chips=['CE', 'UV'], gal=[], logo=None, faq=[]),
- dict(slug='turf-flooring', img='flooring', name=X('Turf & safety flooring', 'Gazon & sols de sécurité', 'Relva & pisos de segurança'),
+  chips=['CE', 'UV'], gal=['ag/shade-1','ag/shade-2','ag/shade-3','ag/shade-4','ag/shade-5','ag/shade-6','ag/shade-7','ag/shade-8'], logo=None, faq=[]),
+ dict(slug='turf-flooring', img='ag/turf-hero', name=X('Turf & safety flooring', 'Gazon & sols de sécurité', 'Relva & pisos de segurança'),
   short=X('Padel and sport turf, EPDM impact surfaces, landscaping.', 'Gazon padel et sport, sols amortissants EPDM, paysager.', 'Relva de padel e desporto, pisos EPDM, paisagismo.'),
   h1=X('Surfaces for play, sport and landscape.', 'Des sols pour le jeu, le sport et le paysage.', 'Pisos para jogo, desporto e paisagismo.'),
   intro=X('Impact-absorbing EPDM and rubber surfaces for playgrounds and fitness areas, federation-approved padel turf, sports pitches, putting greens and landscaping turf.',
@@ -130,8 +130,8 @@ PRODUCTS = [
           (X('Sports & multisport turf','Gazon sport & multisport','Relva desportiva & polidesportiva'),X('Football, hockey and school pitches.','Football, hockey et terrains scolaires.','Futebol, hóquei e campos escolares.')),
           (X('Putting greens','Putting greens','Putting greens'),X('Golf greens for hotels and residences.','Greens de golf pour hôtels et résidences.','Greens de golfe para hotéis e condomínios.')),
           (X('Landscape turf','Gazon paysager','Relva de paisagismo'),X('Natural-look turf for gardens and terraces.','Gazon aspect naturel pour jardins et terrasses.','Relva de aspeto natural para jardins e esplanadas.'))],
-  chips=['EN 1177', 'FEP'], gal=[], logo=None, faq=[]),
- dict(slug='seating', img='seats', name=X('Seating & grandstands', 'Sièges & tribunes', 'Cadeiras & bancadas'),
+  chips=['EN 1177', 'FEP'], gal=['ag/turf-play','proj/croisette-5','ag/epdm-ladybug','ag/turf-villa','ag/epdm-blue','ag/turf-school','ag/epdm-2','ag/turf-r-garden','ag/turf-r-sport'], rng=[('ag/turf-football',X('Football pitches','Terrains de football','Campos de futebol')),('ag/turf-golf',X('Golf & putting greens','Golf & putting greens','Golfe & putting greens')),('ag/turf-play2',X('Playgrounds','Aires de jeux','Parques infantis')),('ag/turf-terrace',X('Landscaping & hotels','Paysagisme & hôtels','Paisagismo & hotéis')),('ag/epdm-3',X('EPDM safety flooring','Sols EPDM amortissants','Pisos EPDM amortecedores')),('ag/epdm-4',X('Colour & graphics','Couleurs & graphismes','Cores & grafismos'))], rng_t=X('Turf and surfaces for every use','Gazon et sols pour chaque usage','Relva e pisos para cada uso'), rng_photo=True, logo=None, faq=[]),
+ dict(slug='seating', img='ag/seat-orange', name=X('Seating & grandstands', 'Sièges & tribunes', 'Cadeiras & bancadas'),
   short=X('Stadium seats and demountable stands.', 'Sièges de stade et tribunes démontables.', 'Cadeiras de estádio e bancadas desmontáveis.'),
   h1=X('Seats and stands for every venue.', 'Des sièges et tribunes pour chaque site.', 'Cadeiras e bancadas para cada recinto.'),
   intro=X('Stadium seats, telescopic and demountable metal grandstands for padel clubs, schools, sports halls and event venues, from a manufacturer that equips major European stadiums.',
@@ -141,7 +141,7 @@ PRODUCTS = [
   ranges=[(X('Stadium seats','Sièges de stade','Cadeiras de estádio'),X('Fixed and tip-up seats in many colours.','Sièges fixes et rabattables, nombreuses couleurs.','Cadeiras fixas e rebatíveis em várias cores.')),
           (X('Demountable grandstands','Tribunes démontables','Bancadas desmontáveis'),X('Metal stands for clubs and events.','Tribunes métalliques pour clubs et événements.','Bancadas metálicas para clubes e eventos.')),
           (X('Telescopic stands','Tribunes télescopiques','Bancadas telescópicas'),X('Retractable seating for indoor halls.','Gradins rétractables pour salles couvertes.','Bancadas retráteis para pavilhões.'))],
-  chips=['UEFA', 'FIFA'], gal=[], logo='daplast', faq=[]),
+  chips=['UEFA', 'FIFA'], gal=['ag/seat-athletics','ag/seat-green','ag/seat-vip','ag/seat-green2','ag/seat-arena'], rng=[('ag/seat-r-tipup',X('Tip-up stadium seats','Sièges rabattables de stade','Cadeiras rebatíveis de estádio')),('ag/seat-r-premium',X('Premium seats with armrests','Sièges premium avec accoudoirs','Cadeiras premium com braços')),('ag/seat-r-beam',X('Seats on beam','Sièges sur poutre','Cadeiras sobre viga')),('ag/seat-r-vip',X('VIP & hospitality seats','Sièges VIP & hospitalité','Cadeiras VIP & hospitalidade')),('ag/seat-r-press',X('Press desks','Pupitres presse','Mesas de imprensa'))], rng_t=X('The seating range','La gamme de sièges','A gama de cadeiras'), logo='daplast', faq=[]),
 ]
 PBY = {p['slug']: p for p in PRODUCTS}
 
@@ -231,7 +231,7 @@ def faqblock(items):
     q = ''.join(f'<details><summary>{L(a)}</summary><p>{L(b)}</p></details>' for a, b in items)
     return f'<section class="sec"><div class="wrap faq"><div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start"><span class="pill">{L(C["faq"])}</span><h2>{L(C["faq_t"])}</h2><p class="muted">{L(C["faq_p"])}</p></div><div>{q}</div></div></section>'
 
-AGW = {"play-beach": 1600, "play-ship": 1600, "play-pirate": 1600, "play-pirate2": 1600, "play-aerial": 1600, "play-castle": 1600, "play-spooky": 2000, "play-carousel": 1600, "play-tower": 1600, "play-robot": 2000, "play-swing": 1600, "fit-palms": 1600, "fit-calis": 1600, "fit-calis2": 1600, "fit-calis3": 1600, "fit-gym": 2000, "fit-gym2": 1564, "fit-senior": 1600, "fit-street": 1600, "fit-court": 1600, "fit-court2": 1600, "fit-court3": 1600, "urb-loungers": 1600, "urb-wave": 1600, "urb-benches": 1600, "urb-nature": 1600, "about-veleta": 1600, "blog-surfacing": 1600, "blog-seaside": 1600, "blog-resort": 1800}
+AGW = {"play-beach": 1600, "play-ship": 1600, "play-pirate": 1600, "play-pirate2": 1600, "play-aerial": 1600, "play-castle": 1600, "play-spooky": 2000, "play-carousel": 1600, "play-tower": 1600, "play-robot": 2000, "play-swing": 1600, "fit-palms": 1600, "fit-calis": 1600, "fit-calis2": 1600, "fit-calis3": 1600, "fit-gym": 2000, "fit-gym2": 1564, "fit-senior": 1600, "fit-street": 1600, "fit-court": 1600, "fit-court2": 1600, "fit-court3": 1600, "urb-loungers": 1600, "urb-wave": 1600, "urb-benches": 1600, "urb-nature": 1600, "about-veleta": 1600, "blog-surfacing": 1600, "blog-seaside": 1600, "blog-resort": 1800, "urb-r-bench": 2000, "urb-r-bench2": 1676, "urb-r-chair": 2000, "urb-r-lounger": 2000, "urb-r-bike": 1514, "urb-r-bin": 1915, "urb-r-bollard": 1751, "urb-r-fountain": 1778, "urb-r-planter": 1976, "urb-r-table": 1962, "urb-r-table2": 2000, "urb-planter-bench": 2000, "fit-senior-park": 2000, "fit-r-elliptical": 2000, "fit-r-bike": 2000, "fit-r-seated": 2000, "fit-r-press": 2000, "fit-r-wheel": 2000, "fit-r-twist": 1964, "shade-hero": 1800, "shade-1": 1800, "shade-2": 1800, "shade-3": 1800, "shade-4": 1800, "shade-5": 1599, "shade-6": 1800, "shade-7": 1800, "shade-8": 1504, "epdm-ladybug": 2000, "epdm-blue": 1600, "epdm-2": 1600, "epdm-3": 1600, "epdm-4": 1600, "turf-football": 1594, "turf-r-garden": 2000, "turf-villa": 1920, "turf-terrace": 1920, "turf-hero": 1920, "turf-play": 1920, "turf-school": 1920, "turf-play2": 1920, "turf-pool": 1920, "turf-r-sport": 2000, "turf-golf": 2000, "seat-hero": 2000, "seat-athletics": 2000, "seat-green": 1440, "seat-vip": 2000, "seat-green2": 1920, "seat-orange": 1920, "seat-arena": 1920, "seat-r-tipup": 1158, "seat-r-premium": 1169, "seat-r-beam": 1654, "seat-r-vip": 2000, "seat-r-press": 1496, "seat-r-stand": 1945}
 
 def rimg(k, sizes='(max-width:1100px) 100vw, 60vw'):
     # responsive src/srcset: u/ photos ship in 1100 and 2000 px versions, ag/ (Agapito) in 1100 and full (up to 2000)
@@ -264,7 +264,7 @@ def page_home():
 <div class="head rv"><h2>{L(X('One supplier for the <span class="hl soft">whole</span> outdoor space.','Un seul fournisseur pour <span class="hl soft">tout</span> l’espace extérieur.','Um só fornecedor para <span class="hl soft">todo</span> o espaço exterior.'))}</h2>
 <p class="muted lead">{L(X('Equipment made in Europe, specified for your site and shipped to it. Supply only, or with supervised installation.','Des équipements fabriqués en Europe, adaptés à votre site et livrés jusqu’à lui. Fourniture seule ou avec installation supervisée.','Equipamentos fabricados na Europa, especificados para o seu local e enviados até lá. Só fornecimento, ou com instalação supervisionada.'))}</p></div>
 <div class="pcs">'''
-    HOME_IMG = {'playgrounds': 'ag/play-pirate', 'padel': 'u/padel-lounge', 'fitness': 'ag/fit-street', 'urban-furniture': 'ag/urb-loungers', 'shade': 'u/shade-sails', 'turf-flooring': 'u/turf-villa', 'seating': 'u/seats-green'}
+    HOME_IMG = {'playgrounds': 'ag/play-pirate', 'padel': 'u/padel-lounge', 'fitness': 'ag/fit-street', 'urban-furniture': 'ag/urb-loungers', 'shade': 'u/shade-sails', 'turf-flooring': 'ag/turf-pool', 'seating': 'u/seats-green'}
     for p in PRODUCTS:
         s += f'<a class="pc rv" href="{url(p["slug"])}"><img {rimg(HOME_IMG[p["slug"]], "(max-width:720px) 100vw, (max-width:1100px) 50vw, 25vw")} alt="" loading="lazy" width="1100" height="733"><span><b>{L(p["name"])}</b><small>{L(p["short"])}</small></span></a>'
     s += f'<div class="pc soon rv"><span class="k">{L(C["soon"])}</span><b>{L(C["soon_items"])}</b><small>{L(X("Ask us now to be first in line.","Demandez-nous dès maintenant pour être les premiers.","Fale connosco já para ser dos primeiros."))}</small></div></div></div></section>'
@@ -303,6 +303,8 @@ def page_product(p):
     s += '<div class="facts">' + ''.join(f'<div><b>{L(a)}</b><span>{L(b)}</span></div>' for a, b in p['facts']) + '</div></div>'
     s += f'<section id="ranges" class="sec"><div class="wrap"><div class="head"><div class="t"><span class="pill">{L(C["ranges"])}</span><h2>{L(X("What we supply","Ce que nous fournissons","O que fornecemos"))}</h2></div><div class="chips" aria-label="{L(C["standards"])}">' + ''.join(f'<span>{c}</span>' for c in p['chips']) + '</div></div><div class="g3">'
     s += ''.join(f'<div class="card" style="padding:26px;gap:8px"><h3>{L(a)}</h3><p class="muted" style="font-size:15px">{L(b)}</p></div>' for a, b in p['ranges']) + '</div></div></section>'
+    if p.get('rng'):
+        s += f'<section class="sec"><div class="wrap"><h2 class="rg-t">{L(p["rng_t"])}</h2><div class="rg{" ph" if p.get("rng_photo") else ""}{" c6" if len(p["rng"]) == 6 and not p.get("rng_photo") else ""}">' + ''.join(f'<a href="{url("contact")}?p={p["slug"]}"><span class="im">{img(k, L(t))}</span><b>{L(t)}</b></a>' for k, t in p['rng']) + '</div></div></section>'
     if p['gal']:
         s += f'<section class="sec"><div class="wrap"><div class="head"><div class="t"><span class="pill">{L(C["gallery"])}</span></div>'
         s += '</div><div class="gal">' + ''.join(f'<figure>{img(g, L(p["name"]))}</figure>' for g in p['gal']) + f'</div><p class="muted" style="font-size:13px;margin-top:12px">{L(C["photo_credit"])}</p></div></section>'
@@ -408,7 +410,7 @@ def dialogs():
         ph = f'<div class="pd-gal">{ph}</div>' if ph else f'<p class="muted">{L(X("Photos coming soon.","Photos bientôt disponibles.","Fotos em breve."))}</p>'
         sl = p['slug']
         out += (f'<dialog class="pd" id="pd-{sl}" aria-labelledby="pdt-{sl}"><div class="pd-in"><div class="pd-h"><img src="{IMG}client-{p["logo"]}.png" alt="" class="pd-logo">'
-                f'<div><span class="w">{L(p["sec"])}</span><h2 id="pdt-{sl}">{L(p["name"])}</h2></div>'
+                f'<div><span class="w">{L(p["sec"])}</span><h2 id="pdt-{sl}" class="sr">{L(p["name"])}</h2></div>'
                 f'<button type="button" class="pd-x" aria-label="{L(X("Close","Fermer","Fechar"))}">&times;</button></div>'
                 f'<p class="muted">{L(p["d"])}</p>{ph}<div style="display:flex;gap:12px;flex-wrap:wrap">'
                 f'<a class="btn" href="{url("contact")}">{L(X("Start a similar project","Démarrer un projet similaire","Iniciar um projeto semelhante"))}</a>'
@@ -420,16 +422,16 @@ def page_projects():
     s += f'<div class="wrap" style="padding-top:40px"><div class="head"><div class="t"><span class="pill">{L(C["projects"])}</span><h1>{L(X("Trusted by public and private clients","La confiance de clients publics et privés","A confiança de clientes públicos e privados"))}</h1></div><p class="muted">{L(X("Schools, developers, public bodies and clubs across Mauritius. Click a logo to see the project.","Écoles, promoteurs, organismes publics et clubs à Maurice. Cliquez sur un logo pour voir le projet.","Escolas, promotores, entidades públicas e clubes na Maurícia. Clique num logótipo para ver o projeto."))}</p></div>{clients(False)}</div>'
     for p in PROJ:
         if not p['n']: continue
-        lg = f'<img src="{IMG}client-{p["logo"]}.png" alt="" style="height:56px;width:auto;align-self:flex-start">' if p['logo'] else ''
+        lg = f'<img src="{IMG}client-{p["logo"]}.png" alt="" class="pj-logo">' if p['logo'] else ''
         # skip photos already shown on the home hero (never show a photo twice on visible pages)
-        gal = ''.join(f'<img src="{PIMG}{p["slug"]}-{i}.jpg" alt="{esc(L(p["name"]))} {i}" loading="lazy" width="1600" height="1200">' for i in range(1, p['n'] + 1) if f'{p["slug"]}-{i}' not in ('cascavelle-1', 'cascavelle-3'))  # shown on the playgrounds page
-        s += f'<section class="sec" id="{p["slug"]}"><div class="wrap"><div class="pj"><div class="pj-t">{lg}<span class="w">{L(p["sec"])}</span><h2>{L(p["name"])}</h2><p class="muted">{L(p["d"])}</p><a href="{p["link"]}" target="_blank" rel="noopener" style="font-weight:700;text-decoration:none">{L(X("Client website ↗","Site du client ↗","Site do cliente ↗"))}</a></div><div class="pj-g">{gal}</div></div></div></section>'
+        gal = ''.join(f'<img src="{PIMG}{p["slug"]}-{i}.jpg" alt="{esc(L(p["name"]))} {i}" loading="lazy" width="1600" height="1200">' for i in range(1, p['n'] + 1) if f'{p["slug"]}-{i}' not in ('cascavelle-1', 'cascavelle-3', 'croisette-5'))  # shown on the playgrounds page
+        s += f'<section class="sec" id="{p["slug"]}"><div class="wrap"><div class="pj"><div class="pj-t">{lg}<span class="w">{L(p["sec"])}</span><h2{' class="sr"' if p['logo'] else ''}>{L(p["name"])}</h2><p class="muted">{L(p["d"])}</p><a href="{p["link"]}" target="_blank" rel="noopener" style="font-weight:700;text-decoration:none">{L(X("Client website ↗","Site du client ↗","Site do cliente ↗"))}</a></div><div class="pj-g">{gal}</div></div></div></section>'
     cards = ''
     for p in PROJ:
         if p['n']: continue
         lg = f'<img src="{IMG}client-{p["logo"]}.png" alt="" style="height:44px;width:auto;align-self:flex-start;margin-bottom:6px" loading="lazy">' if p['logo'] else ''
         nm = f'<a href="{p["link"]}" target="_blank" rel="noopener" style="color:var(--tx);text-decoration:none">{L(p["name"])}</a>' if p['link'] else L(p['name'])
-        cards += f'<div id="{p["slug"]}">{lg}<span class="w">{L(p["sec"])}</span><b>{nm}</b><p>{L(p["d"])}</p></div>'
+        cards += f'<div id="{p["slug"]}">{lg}<span class="w">{L(p["sec"])}</span><b{' class="sr"' if p['logo'] else ''}>{nm}</b><p>{L(p["d"])}</p></div>'
     s += f'<section class="sec"><div class="wrap"><h2 style="font-size:32px;margin-bottom:24px">{L(X("More projects","Autres projets","Outros projetos"))}</h2><div class="proj">{cards}</div></div></section>'
     s += cta()
     return (L(X('Projects | Permanent Summer Spaces','Projets | Permanent Summer Spaces','Projetos | Permanent Summer Spaces')), L(X('Playgrounds, urban furniture, outdoor fitness and padel projects for schools, developers, cities and clubs.','Projets d’aires de jeux, mobilier urbain, fitness extérieur et padel pour écoles, promoteurs, villes et clubs.','Projetos de parques infantis, mobiliário urbano, fitness e padel para escolas, promotores, cidades e clubes.')), s, None)
